@@ -94,6 +94,7 @@ struct UIReviewView: View {
             case "equipment": NavigationStack { EquipmentLibraryView() }
             case "coach": NavigationStack { CoachView(model: model) }
             case "action-library-chest": NavigationStack { ActionLibraryView(part: "chest") }
+            case "action-library-back": NavigationStack { ActionLibraryView(part: "back") }
             case "equipment-motion": NavigationStack { EquipmentLessonView(lesson: .seatedChestPress) }
             case "equipment-grip": NavigationStack { EquipmentLessonView(lesson: .seatedChestPress, initialMode: .detail) }
             case "equipment-mistakes": NavigationStack { EquipmentLessonView(lesson: .seatedChestPress, initialMode: .mistakes) }

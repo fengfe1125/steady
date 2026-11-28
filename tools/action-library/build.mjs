@@ -55,7 +55,7 @@ export function lesson(spec) {
   };
 }
 
-function runtime() {
+export function runtime() {
   const engine = path.join(root, 'tools/anatomy/engine');
   const core = fs.readdirSync(engine).filter(n => /^\d.*\.js$/.test(n) && n !== '70-lesson.js').sort()
     .map(n => fs.readFileSync(path.join(engine, n), 'utf8')).join('\n');

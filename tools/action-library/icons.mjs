@@ -29,7 +29,8 @@ const base = `http://127.0.0.1:${server.address().port}/`;
 
 const only = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
 const rows = JSON.parse(fs.readFileSync(path.join(lessons, 'library.json'), 'utf8')).filter(r => !only || only.has(r.id));
-const browser = await chromium.launch();
+// CHROME=/path/to/chrome uses an installed browser instead of Playwright's download.
+const browser = await chromium.launch(process.env.CHROME ? {executablePath: process.env.CHROME} : {});
 const page = await browser.newPage({viewport: {width: POINTS, height: POINTS}, deviceScaleFactor: 3});
 fs.mkdirSync(out, {recursive: true});
 fs.writeFileSync(path.join(out, 'Contents.json'), JSON.stringify({info: {author: 'xcode', version: 1}}, null, 2) + '\n');
