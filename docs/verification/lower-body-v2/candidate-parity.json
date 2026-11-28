@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 2,
+  "rulesVersion": 2,
+  "programKind": "lowerBodyBasics",
+  "catalogSHA256": "1ddcfc24f5b72f28b0f764a58743c506837725fd49e720c78673371a8ab627ee",
+  "transitionSeconds": 30,
+  "workingSetLimit": 8,
+  "optionOrder": "exerciseID ascending, then role ascending (Unicode code point)",
+  "cases": [
+    {
+      "id": "bodyweight-no-objects--all-ready",
+      "scenario": "bodyweight-no-objects",
+      "variant": "all-ready",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "unloaded-hip-hinge",
+          "role": "warmup",
+          "estimatedSeconds": 70
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    },
+    {
+      "id": "bodyweight-no-objects--floor-access-unsure",
+      "scenario": "bodyweight-no-objects",
+      "variant": "floor-access-unsure",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "unsure"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": null,
+      "errorCode": "plan_conditions_insufficient",
+      "minimumBaseSeconds": null,
+      "minimumBaseMinutes": null
+    },
+    {
+      "id": "bodyweight-no-objects--hip-hinge-missing",
+      "scenario": "bodyweight-no-objects",
+      "variant": "hip-hinge-missing",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    },
+    {
+      "id": "chair-and-fixed-support--all-ready",
+      "scenario": "chair-and-fixed-support",
+      "variant": "all-ready",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "stable-chair",
+        "fixed-support"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "chair-sit-to-stand",
+          "role": "main",
+          "estimatedSeconds": 130
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "supported-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 130
+        },
+        {
+          "exerciseID": "supported-split-squat",
+          "role": "main",
+          "estimatedSeconds": 278
+        },
+        {
+          "exerciseID": "unloaded-hip-hinge",
+          "role": "warmup",
+          "estimatedSeconds": 70
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 854,
+      "minimumBaseMinutes": 15
+    },
+    {
+      "id": "chair-and-fixed-support--floor-access-unsure",
+      "scenario": "chair-and-fixed-support",
+      "variant": "floor-access-unsure",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "stable-chair",
+        "fixed-support"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "unsure"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": null,
+      "errorCode": "plan_conditions_insufficient",
+      "minimumBaseSeconds": null,
+      "minimumBaseMinutes": null
+    },
+    {
+      "id": "chair-and-fixed-support--hip-hinge-missing",
+      "scenario": "chair-and-fixed-support",
+      "variant": "hip-hinge-missing",
+      "experience": "初学者",
+      "equipment": "自重",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "stable-chair",
+        "fixed-support"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "chair-sit-to-stand",
+          "role": "main",
+          "estimatedSeconds": 130
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "supported-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 130
+        },
+        {
+          "exerciseID": "supported-split-squat",
+          "role": "main",
+          "estimatedSeconds": 278
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 854,
+      "minimumBaseMinutes": 15
+    },
+    {
+      "id": "dumbbells--all-ready",
+      "scenario": "dumbbells",
+      "variant": "all-ready",
+      "experience": "初学者",
+      "equipment": "哑铃",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "dumbbells"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "dumbbell-goblet-squat",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "functional-dumbbell-romanian-deadlift",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "unloaded-hip-hinge",
+          "role": "warmup",
+          "estimatedSeconds": 70
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    },
+    {
+      "id": "dumbbells--floor-access-unsure",
+      "scenario": "dumbbells",
+      "variant": "floor-access-unsure",
+      "experience": "初学者",
+      "equipment": "哑铃",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "dumbbells"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "unsure"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "dumbbell-goblet-squat",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "functional-dumbbell-romanian-deadlift",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "unloaded-hip-hinge",
+          "role": "warmup",
+          "estimatedSeconds": 70
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 968,
+      "minimumBaseMinutes": 17
+    },
+    {
+      "id": "dumbbells--hip-hinge-missing",
+      "scenario": "dumbbells",
+      "variant": "hip-hinge-missing",
+      "experience": "初学者",
+      "equipment": "哑铃",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "dumbbells"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "dumbbell-goblet-squat",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    },
+    {
+      "id": "leg-press-and-leg-curl--all-ready",
+      "scenario": "leg-press-and-leg-curl",
+      "variant": "all-ready",
+      "experience": "初学者",
+      "equipment": "健身房",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "leg-press-machine",
+        "leg-curl-machine"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "seated-leg-curl",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "seated-leg-press",
+          "role": "main",
+          "estimatedSeconds": 244
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "unloaded-hip-hinge",
+          "role": "warmup",
+          "estimatedSeconds": 70
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    },
+    {
+      "id": "leg-press-and-leg-curl--floor-access-unsure",
+      "scenario": "leg-press-and-leg-curl",
+      "variant": "floor-access-unsure",
+      "experience": "初学者",
+      "equipment": "健身房",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "leg-press-machine",
+        "leg-curl-machine"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-hinge",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "unsure"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": null,
+      "errorCode": "plan_conditions_insufficient",
+      "minimumBaseSeconds": null,
+      "minimumBaseMinutes": null
+    },
+    {
+      "id": "leg-press-and-leg-curl--hip-hinge-missing",
+      "scenario": "leg-press-and-leg-curl",
+      "variant": "hip-hinge-missing",
+      "experience": "初学者",
+      "equipment": "健身房",
+      "availableMinutes": 30,
+      "availableEquipmentIDs": [
+        "leg-press-machine",
+        "leg-curl-machine"
+      ],
+      "movementConditions": [
+        {
+          "conditionID": "basic-squat",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-rise",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "dumbbell-control",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "floor-access",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "split-stance",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "balance-standing",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "support-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "chair-stable",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-press-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "seated-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "prone-curl-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "leg-extension-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "hip-adduction-setup",
+          "version": 1,
+          "status": "ready"
+        },
+        {
+          "conditionID": "rear-support-stable",
+          "version": 1,
+          "status": "ready"
+        }
+      ],
+      "options": [
+        {
+          "exerciseID": "bodyweight-squat",
+          "role": "main",
+          "estimatedSeconds": 184
+        },
+        {
+          "exerciseID": "floor-glute-bridge",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "legs-calf-raise",
+          "role": "main",
+          "estimatedSeconds": 154
+        },
+        {
+          "exerciseID": "march-in-place",
+          "role": "warmup",
+          "estimatedSeconds": 180
+        },
+        {
+          "exerciseID": "seated-leg-curl",
+          "role": "main",
+          "estimatedSeconds": 214
+        },
+        {
+          "exerciseID": "seated-leg-press",
+          "role": "main",
+          "estimatedSeconds": 244
+        },
+        {
+          "exerciseID": "side-lying-hip-abduction",
+          "role": "main",
+          "estimatedSeconds": 248
+        },
+        {
+          "exerciseID": "walk",
+          "role": "cooldown",
+          "estimatedSeconds": 300
+        },
+        {
+          "exerciseID": "walk",
+          "role": "warmup",
+          "estimatedSeconds": 300
+        }
+      ],
+      "errorCode": null,
+      "minimumBaseSeconds": 908,
+      "minimumBaseMinutes": 16
+    }
+  ]
+}
