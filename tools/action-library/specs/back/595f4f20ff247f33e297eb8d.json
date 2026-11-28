@@ -1,0 +1,135 @@
+{
+  "sourceID": "595f4f20ff247f33e297eb8d",
+  "sourceName": "俯卧 I 字伸展",
+  "part": "back",
+  "title": "俯卧 I 字伸展",
+  "variant": "趴在垫上 · 双臂伸直举过头顶、与身体成一条线向上抬 · 顶端停留 · 侧面",
+  "view": "side",
+  "mirror": true,
+  "times": [
+    3.22,
+    3.5,
+    3.9,
+    4.14,
+    5.06,
+    5.98
+  ],
+  "levels": [
+    0,
+    0.45,
+    0.9,
+    1,
+    0.92,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 90,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -4,
+      "head": 6,
+      "arms": {
+        "near": {
+          "sh": 168,
+          "el": 6
+        },
+        "far": {
+          "sh": 168,
+          "el": 6
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 0,
+          "knee": 0,
+          "ankle": 30
+        },
+        "far": {
+          "hip": 0,
+          "knee": 0,
+          "ankle": 30
+        }
+      }
+    },
+    "1": {
+      "pelvis": 88,
+      "lumbar": -4,
+      "thorax": -8,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 182,
+          "el": 4
+        },
+        "far": {
+          "sh": 180,
+          "el": 4
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 0,
+          "knee": 0,
+          "ankle": 30
+        },
+        "far": {
+          "hip": 0,
+          "knee": 0,
+          "ankle": 30
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -40,
+      "y": -30
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -215,
+      "length": 440
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "trap.lower",
+      "trap.mid"
+    ],
+    "secondary": [
+      "deltoid.post",
+      "rhomboid",
+      "erectors"
+    ]
+  },
+  "primaryNames": [
+    "斜方肌中下部"
+  ],
+  "cue": "趴平后两臂向头前伸直，拳眼朝上。肩往下沉，再把两臂整条抬离地面，胸口随之略离垫，在高处停一两秒后放下。",
+  "mistake": {
+    "title": "靠腰把上身掀高",
+    "fix": "手臂抬到肩能控制的高度就够，肋骨下沿留在垫上，别用下背去换幅度。",
+    "basis": "资料提示抬不高时应减小幅度；通用训练常识：上身掀得过高会变成腰部发力。",
+    "level": 1,
+    "override": {
+      "pelvis": 80,
+      "lumbar": -16,
+      "thorax": -14,
+      "neck": -20,
+      "legs": {
+        "near": {
+          "hip": -10
+        },
+        "far": {
+          "hip": -10
+        }
+      }
+    }
+  },
+  "observation": "0~7 秒侧面机位，人物头朝画面左侧；7.5 秒后换成斜前方，能看到两臂平行向前、拳眼朝上，两臂间距约与肩同宽。腿伸直，脚尖点垫。每次在顶端停约 1 秒。取第 2 次：3.22 秒两臂放在头前的垫上、额头近垫，4.14 秒两臂和胸口抬起，停到 5.06 秒，5.98 秒放回。抬起幅度不大，手离垫约一拳。"
+}

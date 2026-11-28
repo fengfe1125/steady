@@ -1,0 +1,138 @@
+{
+  "sourceID": "66b07aa7f370cc0001ddc233",
+  "sourceName": "悬挂带俯卧撑",
+  "part": "back",
+  "title": "悬挂带俯卧撑",
+  "variant": "站姿前倾 · 背对悬挂点 · 双脚并拢 · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    6.25,
+    6.5,
+    6.95,
+    7.2,
+    7.7,
+    8.15
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 25,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -12,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 108,
+          "el": 6,
+          "f": 1
+        },
+        "far": {
+          "sh": 108,
+          "el": 6,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 0,
+          "knee": 0
+        },
+        "far": {
+          "hip": 0,
+          "knee": 0
+        }
+      }
+    },
+    "1": {
+      "pelvis": 55,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -10,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": -10,
+          "el": 120,
+          "f": 0.7
+        },
+        "far": {
+          "sh": -10,
+          "el": 120,
+          "f": 0.7
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 0,
+          "knee": 0
+        },
+        "far": {
+          "hip": 0,
+          "knee": 0
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "toe",
+    "side": "near",
+    "at": {
+      "x": -70,
+      "y": 0
+    }
+  },
+  "equipment": [
+    {
+      "type": "trx",
+      "anchor": {
+        "x": -140,
+        "y": -400
+      }
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "pec.lower",
+      "pec.upper"
+    ],
+    "secondary": [
+      "triceps.long",
+      "triceps.lat",
+      "deltoid.ant",
+      "serratus",
+      "abs"
+    ]
+  },
+  "primaryNames": [
+    "胸大肌"
+  ],
+  "cue": "背朝挂点站好，双手握把伸在胸前，身体绷成一条斜线向前倒，屈肘让胸口落到两手之间，再推回起点。",
+  "mistake": {
+    "title": "前倒时髋部下沉",
+    "fix": "臀部和腹部一起收紧，让头、髋、脚踝始终连成直线，控制不住就把双脚往后挪、减小倾斜。",
+    "basis": "通用训练常识：悬挂带俯卧撑核心放松时最常见髋部塌下。",
+    "level": 0.6,
+    "override": {
+      "pelvis": 54,
+      "lumbar": -20,
+      "legs": {
+        "near": {
+          "hip": -16
+        },
+        "far": {
+          "hip": -16
+        }
+      }
+    }
+  },
+  "observation": "原片前 6 秒为斜前方机位，6.2 秒后切换为纯侧面，采用侧面段：人物朝右，悬挂点在身后上方的架子上，双脚并拢踩地不动。取 6.2→7.2→8.1 秒这一次：6.2 秒身体约前倾 25°、双臂伸直在胸前略低于肩；7.2 秒前倾约 55°，屈肘、握把在胸前两侧；8.1 秒推回。手随带子移动，没有固定接触点。"
+}

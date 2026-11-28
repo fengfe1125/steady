@@ -1,0 +1,228 @@
+{
+  "sourceID": "564b0b02a9f7e955480feffe",
+  "sourceName": "俯卧弹力带划船",
+  "part": "back",
+  "title": "俯卧弹力带划船",
+  "variant": "俯卧在垫上胸口微抬 · 双臂从头前伸直拉回到胸口两侧 · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    3.68,
+    4.0,
+    4.5,
+    4.72,
+    5.3,
+    5.85
+  ],
+  "levels": [
+    0,
+    0.4,
+    0.88,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 90,
+      "lumbar": -8,
+      "thorax": -10,
+      "neck": -6,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 150,
+          "el": -4,
+          "f": 1
+        },
+        "far": {
+          "sh": 150,
+          "el": -4,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        },
+        "far": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        }
+      }
+    },
+    "0.25": {
+      "pelvis": 90,
+      "lumbar": -8,
+      "thorax": -11,
+      "neck": -6,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 175,
+          "el": -40,
+          "f": 0.7
+        },
+        "far": {
+          "sh": 175,
+          "el": -40,
+          "f": 0.7
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        },
+        "far": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        }
+      }
+    },
+    "0.5": {
+      "pelvis": 90,
+      "lumbar": -8,
+      "thorax": -12,
+      "neck": -6,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 210,
+          "el": -100,
+          "f": 0.6
+        },
+        "far": {
+          "sh": 210,
+          "el": -100,
+          "f": 0.6
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        },
+        "far": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        }
+      }
+    },
+    "0.75": {
+      "pelvis": 90,
+      "lumbar": -8,
+      "thorax": -12,
+      "neck": -6,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 265,
+          "el": -155,
+          "f": 0.5
+        },
+        "far": {
+          "sh": 265,
+          "el": -155,
+          "f": 0.5
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        },
+        "far": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        }
+      }
+    },
+    "1": {
+      "pelvis": 90,
+      "lumbar": -8,
+      "thorax": -12,
+      "neck": -6,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 315,
+          "el": -190,
+          "f": 0.6
+        },
+        "far": {
+          "sh": 315,
+          "el": -190,
+          "f": 0.6
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        },
+        "far": {
+          "hip": 4.6,
+          "knee": 0,
+          "ankle": 54
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -8,
+      "y": -34
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -215,
+      "length": 420
+    },
+    {
+      "type": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "trap.mid",
+      "trap.lower"
+    ],
+    "secondary": [
+      "rhomboid",
+      "deltoid.post",
+      "biceps",
+      "erectors"
+    ]
+  },
+  "primaryNames": [
+    "背阔肌",
+    "斜方肌中下束"
+  ],
+  "cue": "趴在垫子上，胸口离地一点点，双手在头前伸直撑开弹力带；手肘往身体两侧、往后拉，前臂与地面平行，把带子拉到胸前，停顿后再送回前方。",
+  "mistake": {
+    "title": "上身抬得太高，腰部发酸",
+    "fix": "胸口只离地一点，肋骨下沿压住垫子并轻收腹，让背部而不是腰去发力。",
+    "basis": "资料常见错误：腰部感觉比背部更明显。",
+    "level": 1,
+    "override": {
+      "lumbar": -24,
+      "thorax": -20
+    }
+  },
+  "observation": "原片前 8 秒是正侧面（人物俯卧、头朝右），8.92 秒后切到斜后方近景，选侧面这段。双腿伸直并拢，脚尖踩垫，胸口和头微微离地。取 3.68 秒双臂在头前伸直、手接近垫面 → 4.72 秒手肘向后拉、双手拉到下巴/胸口前方 → 约 5.85 秒再送回前方的一次。侧面看不出手肘向两侧打开，用上臂透视缩短表示；弹力带用 band 在手处示意。角度为人工拟合。"
+}

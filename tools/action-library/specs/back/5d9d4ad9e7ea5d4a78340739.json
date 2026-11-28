@@ -1,0 +1,153 @@
+{
+  "sourceID": "5d9d4ad9e7ea5d4a78340739",
+  "sourceName": "俯身弹力带划船",
+  "part": "back",
+  "title": "俯身弹力带划船",
+  "variant": "双脚踩带深俯身 · 对握夹肘拉向腹侧 · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    11.04,
+    11.35,
+    11.95,
+    12.2,
+    12.8,
+    13.36
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 74,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 74,
+          "el": 6,
+          "f": 1
+        },
+        "far": {
+          "sh": 74,
+          "el": 6,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 70,
+          "knee": 10
+        },
+        "far": {
+          "hip": 70,
+          "knee": 10
+        }
+      }
+    },
+    "1": {
+      "pelvis": 74,
+      "lumbar": 0,
+      "thorax": -3,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": -6,
+          "el": 92,
+          "f": 1
+        },
+        "far": {
+          "sh": -6,
+          "el": 92,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 70,
+          "knee": 10
+        },
+        "far": {
+          "hip": 70,
+          "knee": 10
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -22,
+      "y": -178
+    }
+  },
+  "contacts": {
+    "ankle": {
+      "near": {
+        "x": 14,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      },
+      "far": {
+        "x": 2,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      }
+    }
+  },
+  "equipment": [
+    {
+      "type": "cable",
+      "anchor": {
+        "x": 12,
+        "y": -3
+      },
+      "hands": [
+        "near",
+        "far"
+      ],
+      "style": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboid",
+      "trap.mid"
+    ],
+    "secondary": [
+      "teres",
+      "deltoid.post",
+      "biceps",
+      "erectors"
+    ]
+  },
+  "primaryNames": [
+    "背阔肌",
+    "中背部"
+  ],
+  "cue": "脚下压住带子，膝盖微弯、上身俯到接近水平，两手掌心相对垂在膝前。手肘贴着身体往后上方提，把手带到小腹两侧，顶端停一拍再慢慢放下。",
+  "mistake": {
+    "title": "弓腰拉带",
+    "fix": "俯身角度可以小一点，先把背挺平、腹部收紧，再用手肘向后带。",
+    "basis": "资料常见错误：弓腰、肘部未夹紧。",
+    "level": 0.6,
+    "override": {
+      "lumbar": 14,
+      "thorax": 12,
+      "neck": 6,
+      "head": 6
+    }
+  },
+  "observation": "原片前约 8 秒为斜侧面，之后切到正侧面、人物朝右，后段更清楚，选后段：11.04 秒手臂垂直、手在膝盖高度，12.20 秒手肘收到背部上方、手在髋部旁，13.36 秒放回。双脚踩带、膝盖接近伸直，上身约比水平高 25 度，头是最高点；拳心相对，手肘全程贴身。弹力带用 cable 的 band 样式，固定点在脚下。角度为人工拟合。"
+}

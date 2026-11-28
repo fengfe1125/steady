@@ -445,6 +445,275 @@
   }
  },
  {
+  "id": "662a12c2df32480001bf6a7e",
+  "title": "弹力带辅助反握引体",
+  "group": "引体与悬垂",
+  "equipment": [
+   "单杠"
+  ],
+  "lesson": {
+   "id": "back-662a12c2df32480001bf6a7e",
+   "title": "弹力带辅助反握引体",
+   "summary": "双脚并拢踩进弹力带 · 反手窄握 · 腿伸直",
+   "equipment": "单杠",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "弹力带挂在杠中央，两脚并拢踩进带环、腿伸直；掌心朝自己窄握，肘向前下方收，下巴过杠后再放慢回到直臂。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "到顶弓背含胸、头往前探",
+     "detail": "快到杠时把胸口挺向横杠、肩胛往下夹，眼睛平视，别伸脖子去够杠。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-662a12c2df32480001bf6a7e",
+   "resource": "662a12c2df32480001bf6a7e.html",
+   "durationSeconds": 4.08,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.8300000000000005,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "弹力带挂在杠中央，两脚并拢踩进带环、腿伸直；掌心朝自己窄握，肘向前下方收，下巴过杠后再放慢回到直臂。",
+     "startSeconds": 0.8300000000000005,
+     "endSeconds": 1.6300000000000003,
+     "previewTimeSeconds": 0.8300000000000005
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.6300000000000003,
+     "endSeconds": 2.0400000000000005,
+     "previewTimeSeconds": 1.6300000000000003
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 2.0400000000000005,
+     "endSeconds": 3.06,
+     "previewTimeSeconds": 2.0400000000000005
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 3.06,
+     "endSeconds": 4.08,
+     "previewTimeSeconds": 3.06
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 830.0000000000006,
+    "effortEnd": 2040.0000000000005,
+    "returnStart": 2040.0000000000005,
+    "returnEnd": 4079,
+    "duration": 4080
+   },
+   "detailExplanation": "弹力带挂在杠中央，两脚并拢踩进带环、腿伸直；掌心朝自己窄握，肘向前下方收，下巴过杠后再放慢回到直臂。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：到顶弓背含胸、头往前探。\n快到杠时把胸口挺向横杠、肩胛往下夹，眼睛平视，别伸脖子去够杠。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "662a127b0cc0370001df3e89",
+  "title": "弹力带跪姿胸触杠引体",
+  "group": "引体与悬垂",
+  "equipment": [
+   "单杠"
+  ],
+  "lesson": {
+   "id": "back-662a127b0cc0370001df3e89",
+   "title": "弹力带跪姿胸触杠引体",
+   "summary": "双膝跪进弹力带环 · 正手 · 拉到胸口贴杠",
+   "equipment": "单杠",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "弹力带挂在杠中间，双膝跪进带环、小腿收在身后；正手握杠，沉肩后把胸口往横杠送，贴到杠再慢慢放回手臂伸直。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "下巴刚过杠就停",
+     "detail": "胸口继续往杠上靠、肩胛向下夹，宁可借更粗的带子，也要把每次拉满。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-662a127b0cc0370001df3e89",
+   "resource": "662a127b0cc0370001df3e89.html",
+   "durationSeconds": 3.049999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.35999999999999943,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "弹力带挂在杠中间，双膝跪进带环、小腿收在身后；正手握杠，沉肩后把胸口往横杠送，贴到杠再慢慢放回手臂伸直。",
+     "startSeconds": 0.35999999999999943,
+     "endSeconds": 0.8099999999999987,
+     "previewTimeSeconds": 0.35999999999999943
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8099999999999987,
+     "endSeconds": 1.0599999999999987,
+     "previewTimeSeconds": 0.8099999999999987
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.0599999999999987,
+     "endSeconds": 2.1099999999999994,
+     "previewTimeSeconds": 1.0599999999999987
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.1099999999999994,
+     "endSeconds": 3.049999999999999,
+     "previewTimeSeconds": 2.1099999999999994
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 359.99999999999943,
+    "effortEnd": 1059.9999999999986,
+    "returnStart": 1059.9999999999986,
+    "returnEnd": 3048.999999999999,
+    "duration": 3049.999999999999
+   },
+   "detailExplanation": "弹力带挂在杠中间，双膝跪进带环、小腿收在身后；正手握杠，沉肩后把胸口往横杠送，贴到杠再慢慢放回手臂伸直。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：下巴刚过杠就停。\n胸口继续往杠上靠、肩胛向下夹，宁可借更粗的带子，也要把每次拉满。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "肱二头肌",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "662a140d0cc0370001df4fbf",
+  "title": "弹力带直臂下压",
+  "group": "引体与悬垂",
+  "equipment": [
+   "单杠",
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-662a140d0cc0370001df4fbf",
+   "title": "弹力带直臂下压",
+   "summary": "站姿微屈髋 · 带子挂在架子高处 · 直臂从肩高压到大腿前",
+   "equipment": "单杠、弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面向固定点站好，膝盖微弯、上身稍前倾，两手握带向前平举。肘角锁住，用背部带动手臂向下画弧，压到大腿前停一下，再控制着抬回肩高。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "下压时弯手肘",
+     "detail": "胸口挺住，手肘角度从头到尾不变，想着用腋下往下压，而不是用手臂往下推。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-662a140d0cc0370001df4fbf",
+   "resource": "662a140d0cc0370001df4fbf.html",
+   "durationSeconds": 4.0600000000000005,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.5800000000000001,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面向固定点站好，膝盖微弯、上身稍前倾，两手握带向前平举。肘角锁住，用背部带动手臂向下画弧，压到大腿前停一下，再控制着抬回肩高。",
+     "startSeconds": 0.5800000000000001,
+     "endSeconds": 2.1799999999999997,
+     "previewTimeSeconds": 0.5800000000000001
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 2.1799999999999997,
+     "endSeconds": 2.6999999999999993,
+     "previewTimeSeconds": 2.1799999999999997
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 2.6999999999999993,
+     "endSeconds": 3.4800000000000004,
+     "previewTimeSeconds": 2.6999999999999993
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 3.4800000000000004,
+     "endSeconds": 4.0600000000000005,
+     "previewTimeSeconds": 3.4800000000000004
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 580.0000000000001,
+    "effortEnd": 2699.999999999999,
+    "returnStart": 2699.999999999999,
+    "returnEnd": 4059.0000000000005,
+    "duration": 4060.0000000000005
+   },
+   "detailExplanation": "面向固定点站好，膝盖微弯、上身稍前倾，两手握带向前平举。肘角锁住，用背部带动手臂向下画弧，压到大腿前停一下，再控制着抬回肩高。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：下压时弯手肘。\n胸口挺住，手肘角度从头到尾不变，想着用腋下往下压，而不是用手臂往下推。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "大圆肌"
+   ]
+  }
+ },
+ {
   "id": "662a10645c2c850001dd5ac0",
   "title": "吊杠摆荡",
   "group": "引体与悬垂",
@@ -1420,6 +1689,95 @@
    "primaryMuscles": [
     "斜方肌下部",
     "菱形肌"
+   ]
+  }
+ },
+ {
+  "id": "66b0793f4ebbe70001d489ef",
+  "title": "颈后引体向上",
+  "group": "引体与悬垂",
+  "equipment": [
+   "单杠"
+  ],
+  "lesson": {
+   "id": "back-66b0793f4ebbe70001d489ef",
+   "title": "颈后引体向上",
+   "summary": "正手宽握 · 头略前探让杠落在颈后 · 双腿伸直下垂",
+   "equipment": "单杠",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "正手抓杠两手比肩宽一截，头稍向前探，手肘朝两侧往下拉，让后颈靠近横杠，背部收紧停一下再慢慢放直。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "耸着肩往上拽",
+     "detail": "每次起拉前先把肩往下沉、远离耳朵，再让手肘向下发力；做不到就减少次数。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b0793f4ebbe70001d489ef",
+   "resource": "66b0793f4ebbe70001d489ef.html",
+   "durationSeconds": 2,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.33000000000000007,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "正手抓杠两手比肩宽一截，头稍向前探，手肘朝两侧往下拉，让后颈靠近横杠，背部收紧停一下再慢慢放直。",
+     "startSeconds": 0.33000000000000007,
+     "endSeconds": 0.8300000000000001,
+     "previewTimeSeconds": 0.33000000000000007
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8300000000000001,
+     "endSeconds": 1.33,
+     "previewTimeSeconds": 0.8300000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.33,
+     "endSeconds": 1.6799999999999997,
+     "previewTimeSeconds": 1.33
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6799999999999997,
+     "endSeconds": 2,
+     "previewTimeSeconds": 1.6799999999999997
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 330.00000000000006,
+    "effortEnd": 1330,
+    "returnStart": 1330,
+    "returnEnd": 1999,
+    "duration": 2000
+   },
+   "detailExplanation": "正手抓杠两手比肩宽一截，头稍向前探，手肘朝两侧往下拉，让后颈靠近横杠，背部收紧停一下再慢慢放直。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：耸着肩往上拽。\n每次起拉前先把肩往下沉、远离耳朵，再让手肘向下发力；做不到就减少次数。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "大圆肌"
    ]
   }
  },
@@ -2936,6 +3294,96 @@
    "primaryMuscles": [
     "背阔肌",
     "肱二头肌"
+   ]
+  }
+ },
+ {
+  "id": "662a11e00cc0370001df37bb",
+  "title": "阻力带辅助引体",
+  "group": "引体与悬垂",
+  "equipment": [
+   "单杠"
+  ],
+  "lesson": {
+   "id": "back-662a11e00cc0370001df37bb",
+   "title": "阻力带辅助引体",
+   "summary": "单脚踩进阻力带、另一脚搭在上面 · 正手约肩宽 · 底部脚尖接近地面",
+   "equipment": "单杠",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "阻力带一头挂在杠上，一只脚踩进带环、另一脚叠在上面；正手约肩宽握杠，先沉肩再屈肘，把下巴拉过杠，再慢慢放到手臂伸直。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉一半就放",
+     "detail": "带子的帮助够用时就把每次拉到下巴过杠；拉不到顶就换更粗的带子，而不是缩短幅度。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-662a11e00cc0370001df37bb",
+   "resource": "662a11e00cc0370001df37bb.html",
+   "durationSeconds": 3.01,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.5,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "阻力带一头挂在杠上，一只脚踩进带环、另一脚叠在上面；正手约肩宽握杠，先沉肩再屈肘，把下巴拉过杠，再慢慢放到手臂伸直。",
+     "startSeconds": 0.5,
+     "endSeconds": 0.8799999999999999,
+     "previewTimeSeconds": 0.5
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8799999999999999,
+     "endSeconds": 1.05,
+     "previewTimeSeconds": 0.8799999999999999
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.05,
+     "endSeconds": 2.1,
+     "previewTimeSeconds": 1.05
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.1,
+     "endSeconds": 3.01,
+     "previewTimeSeconds": 2.1
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 500,
+    "effortEnd": 1050,
+    "returnStart": 1050,
+    "returnEnd": 3009,
+    "duration": 3010
+   },
+   "detailExplanation": "阻力带一头挂在杠上，一只脚踩进带环、另一脚叠在上面；正手约肩宽握杠，先沉肩再屈肘，把下巴拉过杠，再慢慢放到手臂伸直。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉一半就放。\n带子的帮助够用时就把每次拉到下巴过杠；拉不到顶就换更粗的带子，而不是缩短幅度。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "肱二头肌",
+    "中背部"
    ]
   }
  },
@@ -9188,6 +9636,3392 @@
   }
  },
  {
+  "id": "5b90fca5d734a219f8e010d2",
+  "title": "悬挂带拉背左右交替扭转",
+  "group": "杠铃与器械",
+  "equipment": [
+   "绳索"
+  ],
+  "lesson": {
+   "id": "back-5b90fca5d734a219f8e010d2",
+   "title": "悬挂带拉背左右交替扭转",
+   "summary": "双手同握一个握把 · 每次拉起转向一侧、左右轮换",
+   "equipment": "绳索",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "两手一起握住合并的握把后仰，拉起时把握把带向身体一侧、躯干跟着转过去，放回伸直后下一次转向另一侧。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "只扭腰不拉背",
+     "detail": "先沉肩把肘往后拉，再让躯干顺势转向这一侧；肩膀不要耸起，转身幅度跟着拉的幅度走。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5b90fca5d734a219f8e010d2",
+   "resource": "5b90fca5d734a219f8e010d2.html",
+   "durationSeconds": 8.64,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 2.16,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "两手一起握住合并的握把后仰，拉起时把握把带向身体一侧、躯干跟着转过去，放回伸直后下一次转向另一侧。",
+     "startSeconds": 2.16,
+     "endSeconds": 3.91,
+     "previewTimeSeconds": 2.16
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 3.91,
+     "endSeconds": 4.319999999999999,
+     "previewTimeSeconds": 3.91
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 4.319999999999999,
+     "endSeconds": 6.48,
+     "previewTimeSeconds": 4.319999999999999
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 6.48,
+     "endSeconds": 8.64,
+     "previewTimeSeconds": 6.48
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 2160,
+    "effortEnd": 4319.999999999999,
+    "returnStart": 4319.999999999999,
+    "returnEnd": 8639,
+    "duration": 8640
+   },
+   "detailExplanation": "两手一起握住合并的握把后仰，拉起时把握把带向身体一侧、躯干跟着转过去，放回伸直后下一次转向另一侧。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：只扭腰不拉背。\n先沉肩把肘往后拉，再让躯干顺势转向这一侧；肩膀不要耸起，转身幅度跟着拉的幅度走。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束",
+    "腹斜肌"
+   ]
+  }
+ },
+ {
+  "id": "5b90fbe7d734a219f8e010ae",
+  "title": "悬挂带右侧单臂划船",
+  "group": "杠铃与器械",
+  "equipment": [
+   "绳索"
+  ],
+  "lesson": {
+   "id": "back-5b90fbe7d734a219f8e010ae",
+   "title": "悬挂带右侧单臂划船",
+   "summary": "右手单握合并的握把 · 左手按在胸前 · 身体后仰",
+   "equipment": "绳索",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "右手握住合并后的单个握把，左手按在胸口，身体后仰成一条斜线，右肘贴身向后拉，把胸口带到握把旁，再慢放回去。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "弓背低头去够握把",
+     "detail": "胸口始终朝前上方挺住，后脑勺与脊柱对齐，只让手臂伸直放回，背不要跟着拱起。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5b90fbe7d734a219f8e010ae",
+   "resource": "5b90fbe7d734a219f8e010ae.html",
+   "durationSeconds": 2.299999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.29999999999999893,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "右手握住合并后的单个握把，左手按在胸口，身体后仰成一条斜线，右肘贴身向后拉，把胸口带到握把旁，再慢放回去。",
+     "startSeconds": 0.29999999999999893,
+     "endSeconds": 0.8999999999999986,
+     "previewTimeSeconds": 0.29999999999999893
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8999999999999986,
+     "endSeconds": 1.1499999999999986,
+     "previewTimeSeconds": 0.8999999999999986
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1499999999999986,
+     "endSeconds": 1.6999999999999993,
+     "previewTimeSeconds": 1.1499999999999986
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6999999999999993,
+     "endSeconds": 2.299999999999999,
+     "previewTimeSeconds": 1.6999999999999993
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.9999999999989,
+    "effortEnd": 1149.9999999999986,
+    "returnStart": 1149.9999999999986,
+    "returnEnd": 2298.999999999999,
+    "duration": 2299.999999999999
+   },
+   "detailExplanation": "右手握住合并后的单个握把，左手按在胸口，身体后仰成一条斜线，右肘贴身向后拉，把胸口带到握把旁，再慢放回去。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：弓背低头去够握把。\n胸口始终朝前上方挺住，后脑勺与脊柱对齐，只让手臂伸直放回，背不要跟着拱起。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "66b089d0f370cc0001deac9f",
+  "title": "悬挂带右侧旋转",
+  "group": "杠铃与器械",
+  "equipment": [
+   "绳索"
+  ],
+  "lesson": {
+   "id": "back-66b089d0f370cc0001deac9f",
+   "title": "悬挂带右侧旋转",
+   "summary": "左手单握握把 · 向右转体打开右臂",
+   "equipment": "绳索",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面朝挂点，左手握住握把，身体随右臂向右后方转开，直到两臂接近一条线，再用左臂把身体拉回正面。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "耸肩甩臂，转得太快",
+     "detail": "肩膀下沉，靠躯干带着右臂慢慢转开，回来时用左侧背部把身体拉回，不要借惯性甩。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b089d0f370cc0001deac9f",
+   "resource": "66b089d0f370cc0001deac9f.html",
+   "durationSeconds": 1.9499999999999997,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.2999999999999998,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面朝挂点，左手握住握把，身体随右臂向右后方转开，直到两臂接近一条线，再用左臂把身体拉回正面。",
+     "startSeconds": 0.2999999999999998,
+     "endSeconds": 0.6999999999999997,
+     "previewTimeSeconds": 0.2999999999999998
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.6999999999999997,
+     "endSeconds": 0.9499999999999997,
+     "previewTimeSeconds": 0.6999999999999997
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9499999999999997,
+     "endSeconds": 1.4,
+     "previewTimeSeconds": 0.9499999999999997
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.4,
+     "endSeconds": 1.9499999999999997,
+     "previewTimeSeconds": 1.4
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.99999999999983,
+    "effortEnd": 949.9999999999998,
+    "returnStart": 949.9999999999998,
+    "returnEnd": 1948.9999999999998,
+    "duration": 1949.9999999999998
+   },
+   "detailExplanation": "面朝挂点，左手握住握把，身体随右臂向右后方转开，直到两臂接近一条线，再用左臂把身体拉回正面。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：耸肩甩臂，转得太快。\n肩膀下沉，靠躯干带着右臂慢慢转开，回来时用左侧背部把身体拉回，不要借惯性甩。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "腹斜肌"
+   ]
+  }
+ },
+ {
+  "id": "595f4c86ff247f33e297e9ec",
+  "title": "弹力带 T 字伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-595f4c86ff247f33e297e9ec",
+   "title": "弹力带 T 字伸展",
+   "summary": "站姿 · 双手比肩略宽、略高于肩起始 · 拉到 T 形停顿一拍",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "两脚分开站稳，双臂伸直在面前与肩同高，握距比肩稍宽；夹紧肩胛把弹力带向两边拉成 T 形，停一下再慢慢合拢回身前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉开时耸肩缩脖子",
+     "detail": "动作全程让肩膀远离耳朵，用肩胛向脊柱靠拢来带动手臂；耸肩时把弹力带换松一档。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4c86ff247f33e297e9ec",
+   "resource": "595f4c86ff247f33e297e9ec.html",
+   "durationSeconds": 3.8100000000000005,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.41000000000000014,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "两脚分开站稳，双臂伸直在面前与肩同高，握距比肩稍宽；夹紧肩胛把弹力带向两边拉成 T 形，停一下再慢慢合拢回身前。",
+     "startSeconds": 0.41000000000000014,
+     "endSeconds": 1.0100000000000016,
+     "previewTimeSeconds": 0.41000000000000014
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0100000000000016,
+     "endSeconds": 1.4100000000000001,
+     "previewTimeSeconds": 1.0100000000000016
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.4100000000000001,
+     "endSeconds": 2.710000000000001,
+     "previewTimeSeconds": 1.4100000000000001
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.710000000000001,
+     "endSeconds": 3.8100000000000005,
+     "previewTimeSeconds": 2.710000000000001
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 410.0000000000001,
+    "effortEnd": 1410.0000000000002,
+    "returnStart": 1410.0000000000002,
+    "returnEnd": 3809.0000000000005,
+    "duration": 3810.0000000000005
+   },
+   "detailExplanation": "两脚分开站稳，双臂伸直在面前与肩同高，握距比肩稍宽；夹紧肩胛把弹力带向两边拉成 T 形，停一下再慢慢合拢回身前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉开时耸肩缩脖子。\n动作全程让肩膀远离耳朵，用肩胛向脊柱靠拢来带动手臂；耸肩时把弹力带换松一档。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "菱形肌",
+    "斜方肌中束",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "5dd20c3be7ea5d03d9ffbb75",
+  "title": "弹力带单侧高位下拉",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-5dd20c3be7ea5d03d9ffbb75",
+   "title": "弹力带单侧高位下拉",
+   "summary": "站姿 · 双手把带子举过头顶 · 一侧不动、另一侧屈肘下拉",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "站直收紧腹部，两手比肩稍宽把带子撑在头顶。一只手留在上方不动，另一侧手肘向下向外沉，把手拉到耳朵旁边，停一下再送回，做完一边换另一边。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "握得太窄，带子松掉",
+     "detail": "两手间距放到比肩稍宽，起始时带子就要有一点拉力，下拉时上面那只手也别往里收。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd20c3be7ea5d03d9ffbb75",
+   "resource": "5dd20c3be7ea5d03d9ffbb75.html",
+   "durationSeconds": 2.5,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.40000000000000036,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "站直收紧腹部，两手比肩稍宽把带子撑在头顶。一只手留在上方不动，另一侧手肘向下向外沉，把手拉到耳朵旁边，停一下再送回，做完一边换另一边。",
+     "startSeconds": 0.40000000000000036,
+     "endSeconds": 1,
+     "previewTimeSeconds": 0.40000000000000036
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1,
+     "endSeconds": 1.299999999999999,
+     "previewTimeSeconds": 1
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.299999999999999,
+     "endSeconds": 2,
+     "previewTimeSeconds": 1.299999999999999
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2,
+     "endSeconds": 2.5,
+     "previewTimeSeconds": 2
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 400.00000000000034,
+    "effortEnd": 1299.9999999999989,
+    "returnStart": 1299.9999999999989,
+    "returnEnd": 2499,
+    "duration": 2500
+   },
+   "detailExplanation": "站直收紧腹部，两手比肩稍宽把带子撑在头顶。一只手留在上方不动，另一侧手肘向下向外沉，把手拉到耳朵旁边，停一下再送回，做完一边换另一边。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：握得太窄，带子松掉。\n两手间距放到比肩稍宽，起始时带子就要有一点拉力，下拉时上面那只手也别往里收。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "大圆肌"
+   ]
+  }
+ },
+ {
+  "id": "5d9c5fc2e7ea5d4a7833fd08",
+  "title": "弹力带肩部环绕",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-5d9c5fc2e7ea5d4a7833fd08",
+   "title": "弹力带肩部环绕",
+   "summary": "站姿宽握 · 直臂从身前经头顶绕到身后再绕回",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "站直，双手宽握弹力带并拉紧，手臂始终伸直，从身前慢慢举过头顶绕到臀后，再沿原路绕回身前，全程只动肩不动腰。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "握得太窄，绕到身后时屈肘硬过",
+     "detail": "把两手间距放宽到手臂能伸直绕过头顶为止，感到拉伸但不疼。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5d9c5fc2e7ea5d4a7833fd08",
+   "resource": "5d9c5fc2e7ea5d4a7833fd08.html",
+   "durationSeconds": 4,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.4599999999999991,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "站直，双手宽握弹力带并拉紧，手臂始终伸直，从身前慢慢举过头顶绕到臀后，再沿原路绕回身前，全程只动肩不动腰。",
+     "startSeconds": 0.4599999999999991,
+     "endSeconds": 1.0999999999999996,
+     "previewTimeSeconds": 0.4599999999999991
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0999999999999996,
+     "endSeconds": 1.5700000000000003,
+     "previewTimeSeconds": 1.0999999999999996
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.5700000000000003,
+     "endSeconds": 2.67,
+     "previewTimeSeconds": 1.5700000000000003
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.67,
+     "endSeconds": 4,
+     "previewTimeSeconds": 2.67
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 459.9999999999991,
+    "effortEnd": 1570.0000000000002,
+    "returnStart": 1570.0000000000002,
+    "returnEnd": 3999,
+    "duration": 4000
+   },
+   "detailExplanation": "站直，双手宽握弹力带并拉紧，手臂始终伸直，从身前慢慢举过头顶绕到臀后，再沿原路绕回身前，全程只动肩不动腰。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：握得太窄，绕到身后时屈肘硬过。\n把两手间距放宽到手臂能伸直绕过头顶为止，感到拉伸但不疼。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "三角肌",
+    "斜方肌中束"
+   ]
+  }
+ },
+ {
+  "id": "5d9c6772e381084649a09953",
+  "title": "弹力带颈后伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-5d9c6772e381084649a09953",
+   "title": "弹力带颈后伸展",
+   "summary": "站姿 · 宽握举过头顶 · 直臂向两侧下拉、带子落到颈后",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "两脚分开站稳，双手宽握弹力带举到头顶，手臂伸直向两侧往下拉，让带子贴到颈后、双臂与肩平，停一秒再慢慢举回头顶。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "握距太窄，手臂打不开只能屈肘",
+     "detail": "把两手间距拉宽到约一倍半肩宽，能伸直手臂拉到与肩同高；带子太松没感觉时再收窄一点。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5d9c6772e381084649a09953",
+   "resource": "5d9c6772e381084649a09953.html",
+   "durationSeconds": 2.629999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3100000000000005,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "两脚分开站稳，双手宽握弹力带举到头顶，手臂伸直向两侧往下拉，让带子贴到颈后、双臂与肩平，停一秒再慢慢举回头顶。",
+     "startSeconds": 0.3100000000000005,
+     "endSeconds": 0.7599999999999998,
+     "previewTimeSeconds": 0.3100000000000005
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.7599999999999998,
+     "endSeconds": 1.0099999999999998,
+     "previewTimeSeconds": 0.7599999999999998
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.0099999999999998,
+     "endSeconds": 1.709999999999999,
+     "previewTimeSeconds": 1.0099999999999998
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.709999999999999,
+     "endSeconds": 2.629999999999999,
+     "previewTimeSeconds": 1.709999999999999
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 310.0000000000005,
+    "effortEnd": 1009.9999999999998,
+    "returnStart": 1009.9999999999998,
+    "returnEnd": 2628.999999999999,
+    "duration": 2629.999999999999
+   },
+   "detailExplanation": "两脚分开站稳，双手宽握弹力带举到头顶，手臂伸直向两侧往下拉，让带子贴到颈后、双臂与肩平，停一秒再慢慢举回头顶。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：握距太窄，手臂打不开只能屈肘。\n把两手间距拉宽到约一倍半肩宽，能伸直手臂拉到与肩同高；带子太松没感觉时再收窄一点。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下束",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "68909177e97dfc0001663d7c",
+  "title": "弹力带平地卧推",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-68909177e97dfc0001663d7c",
+   "title": "弹力带平地卧推",
+   "summary": "仰卧垫上屈膝踩地 · 带子压在上背下 · 双手向上推起",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "仰躺在垫子上屈膝踩稳，带子横压在上背下方、两端握在手里。下放时上臂斜向身体两侧约 70 度、前臂竖直，推起到双臂竖直朝天花板、手肘留一点弯，再慢慢放回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "耸肩、头离开垫子",
+     "detail": "推之前先把肩胛往后往下收，后脑和肩膀一直贴住垫子，胸口保持挺起。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-68909177e97dfc0001663d7c",
+   "resource": "68909177e97dfc0001663d7c.html",
+   "durationSeconds": 2.2199999999999998,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.22999999999999954,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "仰躺在垫子上屈膝踩稳，带子横压在上背下方、两端握在手里。下放时上臂斜向身体两侧约 70 度、前臂竖直，推起到双臂竖直朝天花板、手肘留一点弯，再慢慢放回。",
+     "startSeconds": 0.22999999999999954,
+     "endSeconds": 0.8799999999999999,
+     "previewTimeSeconds": 0.22999999999999954
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8799999999999999,
+     "endSeconds": 1.1100000000000003,
+     "previewTimeSeconds": 0.8799999999999999
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1100000000000003,
+     "endSeconds": 1.7299999999999995,
+     "previewTimeSeconds": 1.1100000000000003
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.7299999999999995,
+     "endSeconds": 2.2199999999999998,
+     "previewTimeSeconds": 1.7299999999999995
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 229.99999999999955,
+    "effortEnd": 1110.0000000000002,
+    "returnStart": 1110.0000000000002,
+    "returnEnd": 2218.9999999999995,
+    "duration": 2219.9999999999995
+   },
+   "detailExplanation": "仰躺在垫子上屈膝踩稳，带子横压在上背下方、两端握在手里。下放时上臂斜向身体两侧约 70 度、前臂竖直，推起到双臂竖直朝天花板、手肘留一点弯，再慢慢放回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：耸肩、头离开垫子。\n推之前先把肩胛往后往下收，后脑和肩膀一直贴住垫子，胸口保持挺起。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌",
+    "肱三头肌"
+   ]
+  }
+ },
+ {
+  "id": "5dd207d9e7ea5d03d9ff8c4b",
+  "title": "弹力带双臂开合",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-5dd207d9e7ea5d03d9ff8c4b",
+   "title": "弹力带双臂开合",
+   "summary": "站姿 · 屈肘 90 度举在面前 · 上臂水平向两侧打开",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "站直，两手约与肩同宽拉住带子，上臂抬到面前与地面平行、手肘弯成直角。保持肘角不变，把上臂向两侧水平打开，打到最外停一下，再收回面前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "打开时耸肩",
+     "detail": "胸口挺起、肩胛往下沉，肩膀离耳朵远一点再打开手臂。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd207d9e7ea5d03d9ff8c4b",
+   "resource": "5dd207d9e7ea5d03d9ff8c4b.html",
+   "durationSeconds": 2.24,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.28000000000000114,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "站直，两手约与肩同宽拉住带子，上臂抬到面前与地面平行、手肘弯成直角。保持肘角不变，把上臂向两侧水平打开，打到最外停一下，再收回面前。",
+     "startSeconds": 0.28000000000000114,
+     "endSeconds": 0.8800000000000008,
+     "previewTimeSeconds": 0.28000000000000114
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8800000000000008,
+     "endSeconds": 1.120000000000001,
+     "previewTimeSeconds": 0.8800000000000008
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.120000000000001,
+     "endSeconds": 1.6800000000000015,
+     "previewTimeSeconds": 1.120000000000001
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6800000000000015,
+     "endSeconds": 2.24,
+     "previewTimeSeconds": 1.6800000000000015
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 280.00000000000114,
+    "effortEnd": 1120.000000000001,
+    "returnStart": 1120.000000000001,
+    "returnEnd": 2239,
+    "duration": 2240
+   },
+   "detailExplanation": "站直，两手约与肩同宽拉住带子，上臂抬到面前与地面平行、手肘弯成直角。保持肘角不变，把上臂向两侧水平打开，打到最外停一下，再收回面前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：打开时耸肩。\n胸口挺起、肩胛往下沉，肩膀离耳朵远一点再打开手臂。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "上背部",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "56038745331e338262f3d349",
+  "title": "弹力带窄握划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-56038745331e338262f3d349",
+   "title": "弹力带窄握划船",
+   "summary": "弹力带固定在腰腹高度 · 半蹲站姿 · 双手掌心相对窄握",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "屈膝半蹲稳住下盘，双手对握弹力带；放回时让肩胛向前打开，拉回时手肘贴身向后走，挺胸把肩胛夹紧停一拍。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "肩膀上提去拉",
+     "detail": "动手前先把肩往下沉、肩胛往中间收，再用手肘带着弹力带向后。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-56038745331e338262f3d349",
+   "resource": "56038745331e338262f3d349.html",
+   "durationSeconds": 3.22,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.44999999999999996,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "屈膝半蹲稳住下盘，双手对握弹力带；放回时让肩胛向前打开，拉回时手肘贴身向后走，挺胸把肩胛夹紧停一拍。",
+     "startSeconds": 0.44999999999999996,
+     "endSeconds": 0.9500000000000001,
+     "previewTimeSeconds": 0.44999999999999996
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9500000000000001,
+     "endSeconds": 1.3,
+     "previewTimeSeconds": 0.9500000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3,
+     "endSeconds": 2.45,
+     "previewTimeSeconds": 1.3
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.45,
+     "endSeconds": 3.22,
+     "previewTimeSeconds": 2.45
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 449.99999999999994,
+    "effortEnd": 1300,
+    "returnStart": 1300,
+    "returnEnd": 3219,
+    "duration": 3220
+   },
+   "detailExplanation": "屈膝半蹲稳住下盘，双手对握弹力带；放回时让肩胛向前打开，拉回时手肘贴身向后走，挺胸把肩胛夹紧停一拍。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：肩膀上提去拉。\n动手前先把肩往下沉、肩胛往中间收，再用手肘带着弹力带向后。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下束",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "5b90fb1bd734a219f8e0106c",
+  "title": "弹力绳俯身低位划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5b90fb1bd734a219f8e0106c",
+   "title": "弹力绳俯身低位划船",
+   "summary": "站姿俯身约 45° · 弹力绳固定在前方地面 · 双手同时向后上方拉",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "屈髋俯身到上身前倾约 45°，背保持平直。双手顺着绳子方向把肘拉向身体后方，手到腰侧时停一下，再顺着绳子慢慢送回去。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉的时候弓背含胸",
+     "detail": "先把胸口打开、腰背挺平再拉，弹力太大就往固定点走近一点。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5b90fb1bd734a219f8e0106c",
+   "resource": "5b90fb1bd734a219f8e0106c.html",
+   "durationSeconds": 2.3200000000000003,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3200000000000003,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "屈髋俯身到上身前倾约 45°，背保持平直。双手顺着绳子方向把肘拉向身体后方，手到腰侧时停一下，再顺着绳子慢慢送回去。",
+     "startSeconds": 0.3200000000000003,
+     "endSeconds": 0.7700000000000014,
+     "previewTimeSeconds": 0.3200000000000003
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.7700000000000014,
+     "endSeconds": 1.08,
+     "previewTimeSeconds": 0.7700000000000014
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.08,
+     "endSeconds": 1.620000000000001,
+     "previewTimeSeconds": 1.08
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.620000000000001,
+     "endSeconds": 2.3200000000000003,
+     "previewTimeSeconds": 1.620000000000001
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 320.0000000000003,
+    "effortEnd": 1080,
+    "returnStart": 1080,
+    "returnEnd": 2319.0000000000005,
+    "duration": 2320.0000000000005
+   },
+   "detailExplanation": "屈髋俯身到上身前倾约 45°，背保持平直。双手顺着绳子方向把肘拉向身体后方，手到腰侧时停一下，再顺着绳子慢慢送回去。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉的时候弓背含胸。\n先把胸口打开、腰背挺平再拉，弹力太大就往固定点走近一点。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "595f4e20ff247f33e297eab9",
+  "title": "弹力绳高位划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e20ff247f33e297eab9",
+   "title": "弹力绳高位划船",
+   "summary": "弹力绳固定在胸口高度 · 站姿 · 上臂保持水平向两侧拉开",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面向固定点站稳，双臂在胸前伸直握住把手、与肩同高。上臂保持水平向两侧后方拉开，肘弯曲，拉到上臂和肩连成一线时停住，再慢慢送回胸前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉开时耸肩",
+     "detail": "肩胛先往下沉再往中间收，上臂只在肩的高度水平移动；弹力过大时站近一点。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e20ff247f33e297eab9",
+   "resource": "595f4e20ff247f33e297eab9.html",
+   "durationSeconds": 2.6100000000000003,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3200000000000003,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面向固定点站稳，双臂在胸前伸直握住把手、与肩同高。上臂保持水平向两侧后方拉开，肘弯曲，拉到上臂和肩连成一线时停住，再慢慢送回胸前。",
+     "startSeconds": 0.3200000000000003,
+     "endSeconds": 1.0200000000000005,
+     "previewTimeSeconds": 0.3200000000000003
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0200000000000005,
+     "endSeconds": 1.3100000000000005,
+     "previewTimeSeconds": 1.0200000000000005
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3100000000000005,
+     "endSeconds": 1.9699999999999998,
+     "previewTimeSeconds": 1.3100000000000005
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9699999999999998,
+     "endSeconds": 2.6100000000000003,
+     "previewTimeSeconds": 1.9699999999999998
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 320.0000000000003,
+    "effortEnd": 1310.0000000000005,
+    "returnStart": 1310.0000000000005,
+    "returnEnd": 2609.0000000000005,
+    "duration": 2610.0000000000005
+   },
+   "detailExplanation": "面向固定点站稳，双臂在胸前伸直握住把手、与肩同高。上臂保持水平向两侧后方拉开，肘弯曲，拉到上臂和肩连成一线时停住，再慢慢送回胸前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉开时耸肩。\n肩胛先往下沉再往中间收，上臂只在肩的高度水平移动；弹力过大时站近一点。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "三角肌后束",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "595f4e09ff247f33e297ea9d",
+  "title": "弹力绳高位面拉",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e09ff247f33e297ea9d",
+   "title": "弹力绳高位面拉",
+   "summary": "弹力绳挂在门顶 · 站姿 · 双手拉到耳旁、上臂与肩同高",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面向门站稳，双手握把举向前上方。肘向两侧打开、往后带，把把手拉到耳朵两旁，上臂抬到与肩齐平，停一下再顺着绳子慢慢伸回去。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "耸着肩往后拉",
+     "detail": "拉之前先让肩远离耳朵，肘带动手往后走；肩总是耸起就换弹力小一点的绳。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e09ff247f33e297ea9d",
+   "resource": "595f4e09ff247f33e297ea9d.html",
+   "durationSeconds": 2.929999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3899999999999997,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面向门站稳，双手握把举向前上方。肘向两侧打开、往后带，把把手拉到耳朵两旁，上臂抬到与肩齐平，停一下再顺着绳子慢慢伸回去。",
+     "startSeconds": 0.3899999999999997,
+     "endSeconds": 1.1899999999999995,
+     "previewTimeSeconds": 0.3899999999999997
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.1899999999999995,
+     "endSeconds": 1.4699999999999998,
+     "previewTimeSeconds": 1.1899999999999995
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.4699999999999998,
+     "endSeconds": 2.29,
+     "previewTimeSeconds": 1.4699999999999998
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.29,
+     "endSeconds": 2.929999999999999,
+     "previewTimeSeconds": 2.29
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 389.99999999999966,
+    "effortEnd": 1469.9999999999998,
+    "returnStart": 1469.9999999999998,
+    "returnEnd": 2928.9999999999986,
+    "duration": 2929.9999999999986
+   },
+   "detailExplanation": "面向门站稳，双手握把举向前上方。肘向两侧打开、往后带，把把手拉到耳朵两旁，上臂抬到与肩齐平，停一下再顺着绳子慢慢伸回去。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：耸着肩往后拉。\n拉之前先让肩远离耳朵，肘带动手往后走；肩总是耸起就换弹力小一点的绳。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "上背部",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "595f4e17ff247f33e297eaad",
+  "title": "弹力绳直臂下拉",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e17ff247f33e297eaad",
+   "title": "弹力绳直臂下拉",
+   "summary": "弹力绳挂在门顶 · 屈髋前倾 · 手臂伸直从前上方压到大腿旁",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面向门屈髋前倾，背挺平，双臂伸直握住把手举在前上方。肘保持不弯，用背把双手沿弧线压到大腿两旁，停一下再慢慢放回去。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "屈肘把绳子拽下来",
+     "detail": "肘始终只保留一点点弯度，把手当成手臂的延长；拉不动就换轻一点的弹力绳。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e17ff247f33e297eaad",
+   "resource": "595f4e17ff247f33e297eaad.html",
+   "durationSeconds": 3.379999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.379999999999999,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面向门屈髋前倾，背挺平，双臂伸直握住把手举在前上方。肘保持不弯，用背把双手沿弧线压到大腿两旁，停一下再慢慢放回去。",
+     "startSeconds": 0.379999999999999,
+     "endSeconds": 1.2800000000000011,
+     "previewTimeSeconds": 0.379999999999999
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.2800000000000011,
+     "endSeconds": 1.6900000000000013,
+     "previewTimeSeconds": 1.2800000000000011
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.6900000000000013,
+     "endSeconds": 2.580000000000002,
+     "previewTimeSeconds": 1.6900000000000013
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.580000000000002,
+     "endSeconds": 3.379999999999999,
+     "previewTimeSeconds": 2.580000000000002
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 379.999999999999,
+    "effortEnd": 1690.0000000000014,
+    "returnStart": 1690.0000000000014,
+    "returnEnd": 3378.999999999999,
+    "duration": 3379.999999999999
+   },
+   "detailExplanation": "面向门屈髋前倾，背挺平，双臂伸直握住把手举在前上方。肘保持不弯，用背把双手沿弧线压到大腿两旁，停一下再慢慢放回去。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：屈肘把绳子拽下来。\n肘始终只保留一点点弯度，把手当成手臂的延长；拉不动就换轻一点的弹力绳。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "上背部"
+   ]
+  }
+ },
+ {
+  "id": "5b90fadda29e342ee240f408",
+  "title": "弹力绳坐姿划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5b90fadda29e342ee240f408",
+   "title": "弹力绳坐姿划船",
+   "summary": "坐在垫上屈膝 · 弹力绳固定在脚前地面 · 对握把手拉到腰侧",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐在垫上屈膝、脚跟踩地，上身略向后靠并保持挺直。双手对握把手，手肘贴着身体往后带，拉到肋下停住，再控制着把手臂送回膝前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "靠上身后倒把绳子拉回来",
+     "detail": "躯干角度全程固定，只让手臂和肩胛向后动；弹力太大就让脚离固定点近一些。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5b90fadda29e342ee240f408",
+   "resource": "5b90fadda29e342ee240f408.html",
+   "durationSeconds": 2.379999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.27999999999999936,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐在垫上屈膝、脚跟踩地，上身略向后靠并保持挺直。双手对握把手，手肘贴着身体往后带，拉到肋下停住，再控制着把手臂送回膝前。",
+     "startSeconds": 0.27999999999999936,
+     "endSeconds": 0.879999999999999,
+     "previewTimeSeconds": 0.27999999999999936
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.879999999999999,
+     "endSeconds": 1.1899999999999995,
+     "previewTimeSeconds": 0.879999999999999
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1899999999999995,
+     "endSeconds": 1.7799999999999994,
+     "previewTimeSeconds": 1.1899999999999995
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.7799999999999994,
+     "endSeconds": 2.379999999999999,
+     "previewTimeSeconds": 1.7799999999999994
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 279.9999999999994,
+    "effortEnd": 1189.9999999999995,
+    "returnStart": 1189.9999999999995,
+    "returnEnd": 2378.999999999999,
+    "duration": 2379.999999999999
+   },
+   "detailExplanation": "坐在垫上屈膝、脚跟踩地，上身略向后靠并保持挺直。双手对握把手，手肘贴着身体往后带，拉到肋下停住，再控制着把手臂送回膝前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：靠上身后倒把绳子拉回来。\n躯干角度全程固定，只让手臂和肩胛向后动；弹力太大就让脚离固定点近一些。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下束",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "5d9d48f9e381084649a0a121",
+  "title": "俯身弹力带 A 字伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5d9d48f9e381084649a0a121",
+   "title": "俯身弹力带 A 字伸展",
+   "summary": "双脚并拢踩带 · 俯身接近水平 · 直臂向后上方抬到与躯干平行",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "双脚并拢踩住弹力带中段，膝盖微弯、俯身让背部接近水平；双臂伸直从腿旁向后上方抬，略向外分开成 A 字，抬到与身体平行后停一下再放回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "往后抬时耸肩、含胸缩脖子",
+     "detail": "肩膀往下沉、胸口打开，脖子与背部保持一条线，抬不到与躯干平行就先缩小幅度。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5d9d48f9e381084649a0a121",
+   "resource": "5d9d48f9e381084649a0a121.html",
+   "durationSeconds": 1.8699999999999997,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.25,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "双脚并拢踩住弹力带中段，膝盖微弯、俯身让背部接近水平；双臂伸直从腿旁向后上方抬，略向外分开成 A 字，抬到与身体平行后停一下再放回。",
+     "startSeconds": 0.25,
+     "endSeconds": 0.6999999999999997,
+     "previewTimeSeconds": 0.25
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.6999999999999997,
+     "endSeconds": 0.9299999999999997,
+     "previewTimeSeconds": 0.6999999999999997
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9299999999999997,
+     "endSeconds": 1.4,
+     "previewTimeSeconds": 0.9299999999999997
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.4,
+     "endSeconds": 1.8699999999999997,
+     "previewTimeSeconds": 1.4
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 250,
+    "effortEnd": 929.9999999999998,
+    "returnStart": 929.9999999999998,
+    "returnEnd": 1868.9999999999998,
+    "duration": 1869.9999999999998
+   },
+   "detailExplanation": "双脚并拢踩住弹力带中段，膝盖微弯、俯身让背部接近水平；双臂伸直从腿旁向后上方抬，略向外分开成 A 字，抬到与身体平行后停一下再放回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：往后抬时耸肩、含胸缩脖子。\n肩膀往下沉、胸口打开，脖子与背部保持一条线，抬不到与躯干平行就先缩小幅度。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "三角肌后束",
+    "背阔肌",
+    "斜方肌中束"
+   ]
+  }
+ },
+ {
+  "id": "5dd2141ae38108679c0298b3",
+  "title": "俯身弹力带 W 伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5dd2141ae38108679c0298b3",
+   "title": "俯身弹力带 W 伸展",
+   "summary": "双脚踩带俯身 · 屈肘向后上方打开成 W",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "双脚并拢压住弹力带，屈髋让上身前倾约 30 度、背部保持平直。手肘弯曲向后上方带，两臂在身体两侧形成 W，停一下挤紧肩胛再慢放。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拱背含胸",
+     "detail": "腹部收紧，胸口微微打开，从头顶到尾骨保持一条直线，拉不动就换轻一点的带子。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd2141ae38108679c0298b3",
+   "resource": "5dd2141ae38108679c0298b3.html",
+   "durationSeconds": 2.31,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3500000000000001,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "双脚并拢压住弹力带，屈髋让上身前倾约 30 度、背部保持平直。手肘弯曲向后上方带，两臂在身体两侧形成 W，停一下挤紧肩胛再慢放。",
+     "startSeconds": 0.3500000000000001,
+     "endSeconds": 0.8999999999999999,
+     "previewTimeSeconds": 0.3500000000000001
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8999999999999999,
+     "endSeconds": 1.15,
+     "previewTimeSeconds": 0.8999999999999999
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.15,
+     "endSeconds": 1.6999999999999997,
+     "previewTimeSeconds": 1.15
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6999999999999997,
+     "endSeconds": 2.31,
+     "previewTimeSeconds": 1.6999999999999997
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 350.0000000000001,
+    "effortEnd": 1150,
+    "returnStart": 1150,
+    "returnEnd": 2309,
+    "duration": 2310
+   },
+   "detailExplanation": "双脚并拢压住弹力带，屈髋让上身前倾约 30 度、背部保持平直。手肘弯曲向后上方带，两臂在身体两侧形成 W，停一下挤紧肩胛再慢放。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拱背含胸。\n腹部收紧，胸口微微打开，从头顶到尾骨保持一条直线，拉不动就换轻一点的带子。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "中背部",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "5dd2119de7ea5d03d9fff48a",
+  "title": "俯身弹力带 Y 字伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5dd2119de7ea5d03d9fff48a",
+   "title": "俯身弹力带 Y 字伸展",
+   "summary": "双脚踩带俯身 · 直臂向前上方举成 Y",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "脚掌并拢压住带子，屈膝屈髋前倾，背部平直。两臂保持伸直，从身前斜下方向前上方抬到和躯干成一线，两手分开呈 Y，再慢慢放回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "耸起肩膀把手甩上去",
+     "detail": "抬臂前先把肩胛往下沉，手只举到与躯干平齐，靠背部而不是肩膀上提发力。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd2119de7ea5d03d9fff48a",
+   "resource": "5dd2119de7ea5d03d9fff48a.html",
+   "durationSeconds": 2.14,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.2999999999999998,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "脚掌并拢压住带子，屈膝屈髋前倾，背部平直。两臂保持伸直，从身前斜下方向前上方抬到和躯干成一线，两手分开呈 Y，再慢慢放回。",
+     "startSeconds": 0.2999999999999998,
+     "endSeconds": 0.8500000000000001,
+     "previewTimeSeconds": 0.2999999999999998
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8500000000000001,
+     "endSeconds": 1.0699999999999998,
+     "previewTimeSeconds": 0.8500000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.0699999999999998,
+     "endSeconds": 1.6,
+     "previewTimeSeconds": 1.0699999999999998
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6,
+     "endSeconds": 2.14,
+     "previewTimeSeconds": 1.6
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.99999999999983,
+    "effortEnd": 1069.9999999999998,
+    "returnStart": 1069.9999999999998,
+    "returnEnd": 2139,
+    "duration": 2140
+   },
+   "detailExplanation": "脚掌并拢压住带子，屈膝屈髋前倾，背部平直。两臂保持伸直，从身前斜下方向前上方抬到和躯干成一线，两手分开呈 Y，再慢慢放回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：耸起肩膀把手甩上去。\n抬臂前先把肩胛往下沉，手只举到与躯干平齐，靠背部而不是肩膀上提发力。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "中下斜方肌",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "5d9d4ad9e7ea5d4a78340739",
+  "title": "俯身弹力带划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5d9d4ad9e7ea5d4a78340739",
+   "title": "俯身弹力带划船",
+   "summary": "双脚踩带深俯身 · 对握夹肘拉向腹侧",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "脚下压住带子，膝盖微弯、上身俯到接近水平，两手掌心相对垂在膝前。手肘贴着身体往后上方提，把手带到小腹两侧，顶端停一拍再慢慢放下。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "弓腰拉带",
+     "detail": "俯身角度可以小一点，先把背挺平、腹部收紧，再用手肘向后带。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5d9d4ad9e7ea5d4a78340739",
+   "resource": "5d9d4ad9e7ea5d4a78340739.html",
+   "durationSeconds": 2.3200000000000003,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3100000000000005,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "脚下压住带子，膝盖微弯、上身俯到接近水平，两手掌心相对垂在膝前。手肘贴着身体往后上方提，把手带到小腹两侧，顶端停一拍再慢慢放下。",
+     "startSeconds": 0.3100000000000005,
+     "endSeconds": 0.9100000000000001,
+     "previewTimeSeconds": 0.3100000000000005
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9100000000000001,
+     "endSeconds": 1.1600000000000001,
+     "previewTimeSeconds": 0.9100000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1600000000000001,
+     "endSeconds": 1.7600000000000016,
+     "previewTimeSeconds": 1.1600000000000001
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.7600000000000016,
+     "endSeconds": 2.3200000000000003,
+     "previewTimeSeconds": 1.7600000000000016
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 310.0000000000005,
+    "effortEnd": 1160.0000000000002,
+    "returnStart": 1160.0000000000002,
+    "returnEnd": 2319.0000000000005,
+    "duration": 2320.0000000000005
+   },
+   "detailExplanation": "脚下压住带子，膝盖微弯、上身俯到接近水平，两手掌心相对垂在膝前。手肘贴着身体往后上方提，把手带到小腹两侧，顶端停一拍再慢慢放下。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：弓腰拉带。\n俯身角度可以小一点，先把背挺平、腹部收紧，再用手肘向后带。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "5dd2166ce7ea5d03d9002647",
+  "title": "俯身右侧弹力带单臂划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5dd2166ce7ea5d03d9002647",
+   "title": "俯身右侧弹力带单臂划船",
+   "summary": "前后弓步俯身 · 右脚踩带 · 只拉右臂、左手握带不动",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "右脚在前踩住弹力带成弓步，俯身让背部平直，左手握带停在膝旁；右肩胛先往后收，再用手肘把带子向上拉到腰侧，顶端停一下后慢慢伸直放下。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉起时上身跟着抬起、耸肩借力",
+     "detail": "腹部收紧让躯干角度保持不变，肩膀往下沉，只让手肘贴着身体向后上方走。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd2166ce7ea5d03d9002647",
+   "resource": "5dd2166ce7ea5d03d9002647.html",
+   "durationSeconds": 2.6100000000000003,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3500000000000001,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "右脚在前踩住弹力带成弓步，俯身让背部平直，左手握带停在膝旁；右肩胛先往后收，再用手肘把带子向上拉到腰侧，顶端停一下后慢慢伸直放下。",
+     "startSeconds": 0.3500000000000001,
+     "endSeconds": 1.0499999999999998,
+     "previewTimeSeconds": 0.3500000000000001
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0499999999999998,
+     "endSeconds": 1.3099999999999996,
+     "previewTimeSeconds": 1.0499999999999998
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3099999999999996,
+     "endSeconds": 1.9500000000000002,
+     "previewTimeSeconds": 1.3099999999999996
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9500000000000002,
+     "endSeconds": 2.6100000000000003,
+     "previewTimeSeconds": 1.9500000000000002
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 350.0000000000001,
+    "effortEnd": 1309.9999999999995,
+    "returnStart": 1309.9999999999995,
+    "returnEnd": 2609.0000000000005,
+    "duration": 2610.0000000000005
+   },
+   "detailExplanation": "右脚在前踩住弹力带成弓步，俯身让背部平直，左手握带停在膝旁；右肩胛先往后收，再用手肘把带子向上拉到腰侧，顶端停一下后慢慢伸直放下。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉起时上身跟着抬起、耸肩借力。\n腹部收紧让躯干角度保持不变，肩膀往下沉，只让手肘贴着身体向后上方走。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "菱形肌",
+    "斜方肌中束"
+   ]
+  }
+ },
+ {
+  "id": "564b0b02a9f7e955480feffe",
+  "title": "俯卧弹力带划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-564b0b02a9f7e955480feffe",
+   "title": "俯卧弹力带划船",
+   "summary": "俯卧在垫上胸口微抬 · 双臂从头前伸直拉回到胸口两侧",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴在垫子上，胸口离地一点点，双手在头前伸直撑开弹力带；手肘往身体两侧、往后拉，前臂与地面平行，把带子拉到胸前，停顿后再送回前方。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "上身抬得太高，腰部发酸",
+     "detail": "胸口只离地一点，肋骨下沿压住垫子并轻收腹，让背部而不是腰去发力。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-564b0b02a9f7e955480feffe",
+   "resource": "564b0b02a9f7e955480feffe.html",
+   "durationSeconds": 2.1699999999999995,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.31999999999999984,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴在垫子上，胸口离地一点点，双手在头前伸直撑开弹力带；手肘往身体两侧、往后拉，前臂与地面平行，把带子拉到胸前，停顿后再送回前方。",
+     "startSeconds": 0.31999999999999984,
+     "endSeconds": 0.8199999999999998,
+     "previewTimeSeconds": 0.31999999999999984
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8199999999999998,
+     "endSeconds": 1.0399999999999996,
+     "previewTimeSeconds": 0.8199999999999998
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.0399999999999996,
+     "endSeconds": 1.6199999999999997,
+     "previewTimeSeconds": 1.0399999999999996
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.6199999999999997,
+     "endSeconds": 2.1699999999999995,
+     "previewTimeSeconds": 1.6199999999999997
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 319.99999999999983,
+    "effortEnd": 1039.9999999999995,
+    "returnStart": 1039.9999999999995,
+    "returnEnd": 2168.9999999999995,
+    "duration": 2169.9999999999995
+   },
+   "detailExplanation": "趴在垫子上，胸口离地一点点，双手在头前伸直撑开弹力带；手肘往身体两侧、往后拉，前臂与地面平行，把带子拉到胸前，停顿后再送回前方。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：上身抬得太高，腰部发酸。\n胸口只离地一点，肋骨下沿压住垫子并轻收腹，让背部而不是腰去发力。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "662a145ba1be1200017af3b4",
+  "title": "高位弹力带划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-662a145ba1be1200017af3b4",
+   "title": "高位弹力带划船",
+   "summary": "弹力带挂在高于头顶的立柱上 · 站直斜向下拉 · 手到胸前、肘夹向身后",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面向高处的固定点站直，双臂斜向上伸直拉紧带子；呼气把手柄拉到胸口高度，手肘往身后收、肩胛夹紧，肩一直往下沉，再吸气慢慢送回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉的时候肩膀往上耸",
+     "detail": "先把肩往下压住再拉，手肘向后下方走，感觉是肩胛在夹，而不是脖子在用力。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-662a145ba1be1200017af3b4",
+   "resource": "662a145ba1be1200017af3b4.html",
+   "durationSeconds": 4.08,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.5399999999999991,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面向高处的固定点站直，双臂斜向上伸直拉紧带子；呼气把手柄拉到胸口高度，手肘往身后收、肩胛夹紧，肩一直往下沉，再吸气慢慢送回。",
+     "startSeconds": 0.5399999999999991,
+     "endSeconds": 1.0399999999999991,
+     "previewTimeSeconds": 0.5399999999999991
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0399999999999991,
+     "endSeconds": 1.3599999999999994,
+     "previewTimeSeconds": 1.0399999999999991
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3599999999999994,
+     "endSeconds": 2.9399999999999995,
+     "previewTimeSeconds": 1.3599999999999994
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.9399999999999995,
+     "endSeconds": 4.08,
+     "previewTimeSeconds": 2.9399999999999995
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 539.9999999999991,
+    "effortEnd": 1359.9999999999995,
+    "returnStart": 1359.9999999999995,
+    "returnEnd": 4079,
+    "duration": 4080
+   },
+   "detailExplanation": "面向高处的固定点站直，双臂斜向上伸直拉紧带子；呼气把手柄拉到胸口高度，手肘往身后收、肩胛夹紧，肩一直往下沉，再吸气慢慢送回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉的时候肩膀往上耸。\n先把肩往下压住再拉，手肘向后下方走，感觉是肩胛在夹，而不是脖子在用力。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "三角肌后束",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "66b08b0cf370cc0001dec608",
+  "title": "悬挂带 L 字引体向上",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b08b0cf370cc0001dec608",
+   "title": "悬挂带 L 字引体向上",
+   "summary": "坐在悬挂点正下方 · 双腿伸直成 L 字 · 把臀部拉离垫面",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐在悬挂点正下方，双腿并拢伸直，双手举过头握住把手。用背把手肘向下拉到身体两侧，臀部和双腿一起离开垫子，保持 L 字，再慢慢坐回去。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉起时腿塌下去，L 字散了",
+     "detail": "腹部和大腿前侧一直收紧，腿伸直与上身保持约 90°；腿抬不住就先让脚跟留在垫上做。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b08b0cf370cc0001dec608",
+   "resource": "66b08b0cf370cc0001dec608.html",
+   "durationSeconds": 1.829999999999998,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.23999999999999844,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐在悬挂点正下方，双腿并拢伸直，双手举过头握住把手。用背把手肘向下拉到身体两侧，臀部和双腿一起离开垫子，保持 L 字，再慢慢坐回去。",
+     "startSeconds": 0.23999999999999844,
+     "endSeconds": 0.6899999999999995,
+     "previewTimeSeconds": 0.23999999999999844
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.6899999999999995,
+     "endSeconds": 0.9099999999999984,
+     "previewTimeSeconds": 0.6899999999999995
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9099999999999984,
+     "endSeconds": 1.3899999999999988,
+     "previewTimeSeconds": 0.9099999999999984
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.3899999999999988,
+     "endSeconds": 1.8299999999999983,
+     "previewTimeSeconds": 1.3899999999999988
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 239.99999999999844,
+    "effortEnd": 909.9999999999984,
+    "returnStart": 909.9999999999984,
+    "returnEnd": 1828.9999999999982,
+    "duration": 1829.9999999999982
+   },
+   "detailExplanation": "坐在悬挂点正下方，双腿并拢伸直，双手举过头握住把手。用背把手肘向下拉到身体两侧，臀部和双腿一起离开垫子，保持 L 字，再慢慢坐回去。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉起时腿塌下去，L 字散了。\n腹部和大腿前侧一直收紧，腿伸直与上身保持约 90°；腿抬不住就先让脚跟留在垫上做。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "66b08ae7f370cc0001dec2d3",
+  "title": "悬挂带垂直拉背",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b08ae7f370cc0001dec2d3",
+   "title": "悬挂带垂直拉背",
+   "summary": "仰卧在挂点正下方 · 屈膝踩地 · 竖直向上拉",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "躺到挂点正下方，双臂竖直握住握把，屈膝踩稳地面，大臂贴着身体两侧把胸口竖直拉向握把，再慢慢放回伸直。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "臀部先塌下去",
+     "detail": "拉起前先收紧臀部和腹部，让肩、髋、膝保持一条斜线，靠背部把整个躯干带上去。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b08ae7f370cc0001dec2d3",
+   "resource": "66b08ae7f370cc0001dec2d3.html",
+   "durationSeconds": 2,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.29999999999999893,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "躺到挂点正下方，双臂竖直握住握把，屈膝踩稳地面，大臂贴着身体两侧把胸口竖直拉向握把，再慢慢放回伸直。",
+     "startSeconds": 0.29999999999999893,
+     "endSeconds": 0.75,
+     "previewTimeSeconds": 0.29999999999999893
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.75,
+     "endSeconds": 1,
+     "previewTimeSeconds": 0.75
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1,
+     "endSeconds": 1.549999999999999,
+     "previewTimeSeconds": 1
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.549999999999999,
+     "endSeconds": 2,
+     "previewTimeSeconds": 1.549999999999999
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.9999999999989,
+    "effortEnd": 1000,
+    "returnStart": 1000,
+    "returnEnd": 1999,
+    "duration": 2000
+   },
+   "detailExplanation": "躺到挂点正下方，双臂竖直握住握把，屈膝踩稳地面，大臂贴着身体两侧把胸口竖直拉向握把，再慢慢放回伸直。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：臀部先塌下去。\n拉起前先收紧臀部和腹部，让肩、髋、膝保持一条斜线，靠背部把整个躯干带上去。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "66b07aa7f370cc0001ddc233",
+  "title": "悬挂带俯卧撑",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b07aa7f370cc0001ddc233",
+   "title": "悬挂带俯卧撑",
+   "summary": "站姿前倾 · 背对悬挂点 · 双脚并拢",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "背朝挂点站好，双手握把伸在胸前，身体绷成一条斜线向前倒，屈肘让胸口落到两手之间，再推回起点。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "前倒时髋部下沉",
+     "detail": "臀部和腹部一起收紧，让头、髋、脚踝始终连成直线，控制不住就把双脚往后挪、减小倾斜。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b07aa7f370cc0001ddc233",
+   "resource": "66b07aa7f370cc0001ddc233.html",
+   "durationSeconds": 1.9000000000000004,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.25,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "背朝挂点站好，双手握把伸在胸前，身体绷成一条斜线向前倒，屈肘让胸口落到两手之间，再推回起点。",
+     "startSeconds": 0.25,
+     "endSeconds": 0.7000000000000002,
+     "previewTimeSeconds": 0.25
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.7000000000000002,
+     "endSeconds": 0.9500000000000002,
+     "previewTimeSeconds": 0.7000000000000002
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9500000000000002,
+     "endSeconds": 1.4500000000000002,
+     "previewTimeSeconds": 0.9500000000000002
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.4500000000000002,
+     "endSeconds": 1.9000000000000004,
+     "previewTimeSeconds": 1.4500000000000002
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 250,
+    "effortEnd": 950.0000000000002,
+    "returnStart": 950.0000000000002,
+    "returnEnd": 1899.0000000000005,
+    "duration": 1900.0000000000005
+   },
+   "detailExplanation": "背朝挂点站好，双手握把伸在胸前，身体绷成一条斜线向前倒，屈肘让胸口落到两手之间，再推回起点。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：前倒时髋部下沉。\n臀部和腹部一起收紧，让头、髋、脚踝始终连成直线，控制不住就把双脚往后挪、减小倾斜。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌"
+   ]
+  }
+ },
+ {
+  "id": "6964b4ef67fd8b0001b7a39c",
+  "title": "悬挂带跪姿俯卧撑",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-6964b4ef67fd8b0001b7a39c",
+   "title": "悬挂带跪姿俯卧撑",
+   "summary": "双膝跪地 · 背对挂点前倾 · 最低点停一下",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "跪稳后背对挂点，握把放在身前，从头到膝绷成一条线向前倒，肘部斜向外下放到胸口与手同高，停一下再推回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "下放时腰往下塌",
+     "detail": "夹紧臀部、收住腹部，让肩、髋、膝在一条线上前倒；撑不住就缩短带子或减小前倾。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-6964b4ef67fd8b0001b7a39c",
+   "resource": "6964b4ef67fd8b0001b7a39c.html",
+   "durationSeconds": 3.1199999999999997,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.54,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "跪稳后背对挂点，握把放在身前，从头到膝绷成一条线向前倒，肘部斜向外下放到胸口与手同高，停一下再推回。",
+     "startSeconds": 0.54,
+     "endSeconds": 1.04,
+     "previewTimeSeconds": 0.54
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.04,
+     "endSeconds": 1.8399999999999999,
+     "previewTimeSeconds": 1.04
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.8399999999999999,
+     "endSeconds": 2.5399999999999996,
+     "previewTimeSeconds": 1.8399999999999999
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.5399999999999996,
+     "endSeconds": 3.1199999999999997,
+     "previewTimeSeconds": 2.5399999999999996
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 540,
+    "effortEnd": 1839.9999999999998,
+    "returnStart": 1839.9999999999998,
+    "returnEnd": 3118.9999999999995,
+    "duration": 3119.9999999999995
+   },
+   "detailExplanation": "跪稳后背对挂点，握把放在身前，从头到膝绷成一条线向前倒，肘部斜向外下放到胸口与手同高，停一下再推回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：下放时腰往下塌。\n夹紧臀部、收住腹部，让肩、髋、膝在一条线上前倒；撑不住就缩短带子或减小前倾。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌",
+    "肱三头肌"
+   ]
+  }
+ },
+ {
+  "id": "66b087145568440001824573",
+  "title": "悬挂带划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b087145568440001824573",
+   "title": "悬挂带划船",
+   "summary": "面朝悬挂点 · 身体后仰斜拉 · 双臂同时",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "面朝挂点后仰，双臂伸直托住体重，脚跟踩稳，夹肘贴着身体把胸口拉向握把，身体保持一块板，再慢慢放回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "髋部后坐，身体折成弓形",
+     "detail": "后仰时收紧臀部，让肩、髋、脚跟连成直线，用背发力把整块身体拉起来，而不是先坐后再挺。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b087145568440001824573",
+   "resource": "66b087145568440001824573.html",
+   "durationSeconds": 2.5,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.29999999999999893,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "面朝挂点后仰，双臂伸直托住体重，脚跟踩稳，夹肘贴着身体把胸口拉向握把，身体保持一块板，再慢慢放回。",
+     "startSeconds": 0.29999999999999893,
+     "endSeconds": 1,
+     "previewTimeSeconds": 0.29999999999999893
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1,
+     "endSeconds": 1.25,
+     "previewTimeSeconds": 1
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.25,
+     "endSeconds": 1.9000000000000004,
+     "previewTimeSeconds": 1.25
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9000000000000004,
+     "endSeconds": 2.5,
+     "previewTimeSeconds": 1.9000000000000004
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.9999999999989,
+    "effortEnd": 1250,
+    "returnStart": 1250,
+    "returnEnd": 2499,
+    "duration": 2500
+   },
+   "detailExplanation": "面朝挂点后仰，双臂伸直托住体重，脚跟踩稳，夹肘贴着身体把胸口拉向握把，身体保持一块板，再慢慢放回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：髋部后坐，身体折成弓形。\n后仰时收紧臀部，让肩、髋、脚跟连成直线，用背发力把整块身体拉起来，而不是先坐后再挺。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "66b084f3d835de0001adf8a1",
+  "title": "悬挂带交替弓步胸椎旋转",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b084f3d835de0001adf8a1",
+   "title": "悬挂带交替弓步胸椎旋转",
+   "summary": "背对悬挂点 · 深弓步 · 一臂举过头、另一臂向侧后打开带动上背转体",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "背对悬挂点，双手握把垂在身前。向前迈一大步下蹲成弓步，同时前腿同侧的手臂向侧后方打开、另一只手举过头，让胸口转开，再收腿站回，换另一侧。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "转体时上身前后晃",
+     "detail": "前膝稳在脚踝上方，躯干保持竖直，只让胸口转开；放慢速度做。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b084f3d835de0001adf8a1",
+   "resource": "66b084f3d835de0001adf8a1.html",
+   "durationSeconds": 3.5,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.41000000000000014,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "背对悬挂点，双手握把垂在身前。向前迈一大步下蹲成弓步，同时前腿同侧的手臂向侧后方打开、另一只手举过头，让胸口转开，再收腿站回，换另一侧。",
+     "startSeconds": 0.41000000000000014,
+     "endSeconds": 1.4100000000000001,
+     "previewTimeSeconds": 0.41000000000000014
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.4100000000000001,
+     "endSeconds": 1.75,
+     "previewTimeSeconds": 1.4100000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.75,
+     "endSeconds": 2.8099999999999987,
+     "previewTimeSeconds": 1.75
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.8099999999999987,
+     "endSeconds": 3.5,
+     "previewTimeSeconds": 2.8099999999999987
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 410.0000000000001,
+    "effortEnd": 1750,
+    "returnStart": 1750,
+    "returnEnd": 3499,
+    "duration": 3500
+   },
+   "detailExplanation": "背对悬挂点，双手握把垂在身前。向前迈一大步下蹲成弓步，同时前腿同侧的手臂向侧后方打开、另一只手举过头，让胸口转开，再收腿站回，换另一侧。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：转体时上身前后晃。\n前膝稳在脚踝上方，躯干保持竖直，只让胸口转开；放慢速度做。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸椎",
+    "上背部"
+   ]
+  }
+ },
+ {
+  "id": "66b07ad7d835de0001ad6348",
+  "title": "悬挂带退阶俯卧撑",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "悬挂带"
+  ],
+  "lesson": {
+   "id": "back-66b07ad7d835de0001ad6348",
+   "title": "悬挂带退阶俯卧撑",
+   "summary": "前后弓步站立 · 前倾角度较小的简化版",
+   "equipment": "悬挂带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "背朝挂点前后分腿站稳，双手握把伸在胸前，躯干绷直向前倾，屈肘让胸口落到握把之间，再推回起点；觉得太难就把前脚往后收。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "下放时髋部下沉、腰塌",
+     "detail": "收紧臀部和腹部，让头、髋、后脚跟连成一条线；前腿只负责稳定，不要靠屈膝蹲下代替推。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-66b07ad7d835de0001ad6348",
+   "resource": "66b07ad7d835de0001ad6348.html",
+   "durationSeconds": 2.3999999999999986,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.29999999999999893,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "背朝挂点前后分腿站稳，双手握把伸在胸前，躯干绷直向前倾，屈肘让胸口落到握把之间，再推回起点；觉得太难就把前脚往后收。",
+     "startSeconds": 0.29999999999999893,
+     "endSeconds": 0.8999999999999986,
+     "previewTimeSeconds": 0.29999999999999893
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8999999999999986,
+     "endSeconds": 1.1799999999999997,
+     "previewTimeSeconds": 0.8999999999999986
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1799999999999997,
+     "endSeconds": 1.799999999999999,
+     "previewTimeSeconds": 1.1799999999999997
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.799999999999999,
+     "endSeconds": 2.3999999999999986,
+     "previewTimeSeconds": 1.799999999999999
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 299.9999999999989,
+    "effortEnd": 1179.9999999999998,
+    "returnStart": 1179.9999999999998,
+    "returnEnd": 2398.9999999999986,
+    "duration": 2399.9999999999986
+   },
+   "detailExplanation": "背朝挂点前后分腿站稳，双手握把伸在胸前，躯干绷直向前倾，屈肘让胸口落到握把之间，再推回起点；觉得太难就把前脚往后收。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：下放时髋部下沉、腰塌。\n收紧臀部和腹部，让头、髋、后脚跟连成一条线；前腿只负责稳定，不要靠屈膝蹲下代替推。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌上部",
+    "胸大肌"
+   ]
+  }
+ },
+ {
+  "id": "595f4e18ff247f33e297eaaf",
+  "title": "站姿弹力绳左肩外旋",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e18ff247f33e297eaaf",
+   "title": "站姿弹力绳左肩外旋",
+   "summary": "弹力绳固定在身体右侧腹部高度 · 左肘贴身、只转左前臂",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "弹力绳固定在右侧、与腹部同高；左上臂夹在体侧、屈肘约 90°，只让左前臂从腹前向外打开，右手握另一端不动，慢慢收回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "左大臂离开身体、身子跟着转",
+     "detail": "换一根更轻的弹力绳，左肘像夹着一条毛巾一样贴住身体，只让前臂转动。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e18ff247f33e297eaaf",
+   "resource": "595f4e18ff247f33e297eaaf.html",
+   "durationSeconds": 2.9799999999999986,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.4499999999999993,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "弹力绳固定在右侧、与腹部同高；左上臂夹在体侧、屈肘约 90°，只让左前臂从腹前向外打开，右手握另一端不动，慢慢收回。",
+     "startSeconds": 0.4499999999999993,
+     "endSeconds": 1.049999999999999,
+     "previewTimeSeconds": 0.4499999999999993
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.049999999999999,
+     "endSeconds": 1.4900000000000002,
+     "previewTimeSeconds": 1.049999999999999
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.4900000000000002,
+     "endSeconds": 2.2499999999999982,
+     "previewTimeSeconds": 1.4900000000000002
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.2499999999999982,
+     "endSeconds": 2.9799999999999986,
+     "previewTimeSeconds": 2.2499999999999982
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 449.9999999999993,
+    "effortEnd": 1490.0000000000002,
+    "returnStart": 1490.0000000000002,
+    "returnEnd": 2978.9999999999986,
+    "duration": 2979.9999999999986
+   },
+   "detailExplanation": "弹力绳固定在右侧、与腹部同高；左上臂夹在体侧、屈肘约 90°，只让左前臂从腹前向外打开，右手握另一端不动，慢慢收回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：左大臂离开身体、身子跟着转。\n换一根更轻的弹力绳，左肘像夹着一条毛巾一样贴住身体，只让前臂转动。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "冈下肌",
+    "上背部"
+   ]
+  }
+ },
+ {
+  "id": "595f4c78ff247f33e297e9e3",
+  "title": "站姿右侧弹力带肩外旋",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-595f4c78ff247f33e297e9e3",
+   "title": "站姿右侧弹力带肩外旋",
+   "summary": "站姿 · 只练右肩：右前臂向外旋开，左手在身前固定不动",
+   "equipment": "弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "站直，两肘贴住腰侧弯成直角握住弹力带，左手留在身前不动，右前臂以肘为轴向外打开，到最大处后慢慢转回身前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "右肘离开身体往外甩",
+     "detail": "右上臂始终贴住体侧，只让前臂转动；肘部守不住就换一根更松的弹力带。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4c78ff247f33e297e9e3",
+   "resource": "595f4c78ff247f33e297e9e3.html",
+   "durationSeconds": 4.01,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.6999999999999993,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "站直，两肘贴住腰侧弯成直角握住弹力带，左手留在身前不动，右前臂以肘为轴向外打开，到最大处后慢慢转回身前。",
+     "startSeconds": 0.6999999999999993,
+     "endSeconds": 2,
+     "previewTimeSeconds": 0.6999999999999993
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 2,
+     "endSeconds": 2.5,
+     "previewTimeSeconds": 2
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 2.5,
+     "endSeconds": 3.299999999999999,
+     "previewTimeSeconds": 2.5
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 3.299999999999999,
+     "endSeconds": 4.01,
+     "previewTimeSeconds": 3.299999999999999
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 699.9999999999993,
+    "effortEnd": 2500,
+    "returnStart": 2500,
+    "returnEnd": 4009,
+    "duration": 4010
+   },
+   "detailExplanation": "站直，两肘贴住腰侧弯成直角握住弹力带，左手留在身前不动，右前臂以肘为轴向外打开，到最大处后慢慢转回身前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：右肘离开身体往外甩。\n右上臂始终贴住体侧，只让前臂转动；肘部守不住就换一根更松的弹力带。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "冈下肌",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "595f4e1fff247f33e297eab7",
+  "title": "站姿右侧弹力绳划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e1fff247f33e297eab7",
+   "title": "站姿右侧弹力绳划船",
+   "summary": "半蹲站姿 · 弹力绳固定在腹部高度 · 左手伸直不动、只用右臂拉",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "微微下蹲站稳，双手对握两个把手伸在腹前。左手原地不动，右肘贴着身体侧面往后带，右手到肋骨下方停一下，再慢慢伸回去和左手并齐。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "身体后仰借力",
+     "detail": "躯干一直保持竖直，只让右臂和右侧肩胛往后动；拉不动就向固定点走近一步。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e1fff247f33e297eab7",
+   "resource": "595f4e1fff247f33e297eab7.html",
+   "durationSeconds": 2.460000000000001,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3100000000000005,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "微微下蹲站稳，双手对握两个把手伸在腹前。左手原地不动，右肘贴着身体侧面往后带，右手到肋骨下方停一下，再慢慢伸回去和左手并齐。",
+     "startSeconds": 0.3100000000000005,
+     "endSeconds": 0.9600000000000009,
+     "previewTimeSeconds": 0.3100000000000005
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9600000000000009,
+     "endSeconds": 1.2200000000000006,
+     "previewTimeSeconds": 0.9600000000000009
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.2200000000000006,
+     "endSeconds": 1.9100000000000001,
+     "previewTimeSeconds": 1.2200000000000006
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9100000000000001,
+     "endSeconds": 2.460000000000001,
+     "previewTimeSeconds": 1.9100000000000001
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 310.0000000000005,
+    "effortEnd": 1220.0000000000007,
+    "returnStart": 1220.0000000000007,
+    "returnEnd": 2459.000000000001,
+    "duration": 2460.000000000001
+   },
+   "detailExplanation": "微微下蹲站稳，双手对握两个把手伸在腹前。左手原地不动，右肘贴着身体侧面往后带，右手到肋骨下方停一下，再慢慢伸回去和左手并齐。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：身体后仰借力。\n躯干一直保持竖直，只让右臂和右侧肩胛往后动；拉不动就向固定点走近一步。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下束",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "68905671e97dfc0001644c4c",
+  "title": "坐姿弹力带 L 字伸展",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "垫高物",
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-68905671e97dfc0001644c4c",
+   "title": "坐姿弹力带 L 字伸展",
+   "summary": "坐在椅子上 · 上臂贴体侧屈肘九十度 · 前臂向外旋开",
+   "equipment": "垫高物、弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐直挺胸，两肘贴在腰侧弯成直角，双手握住弹力带两端，以肘为轴让前臂向外打开，再慢慢收回到身前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "手肘离开身体往外抬",
+     "detail": "想象腋下夹着一条毛巾，整个过程上臂不离开体侧；拉不开时换一根更松的弹力带。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-68905671e97dfc0001644c4c",
+   "resource": "68905671e97dfc0001644c4c.html",
+   "durationSeconds": 2.209999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3200000000000003,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐直挺胸，两肘贴在腰侧弯成直角，双手握住弹力带两端，以肘为轴让前臂向外打开，再慢慢收回到身前。",
+     "startSeconds": 0.3200000000000003,
+     "endSeconds": 0.8699999999999992,
+     "previewTimeSeconds": 0.3200000000000003
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8699999999999992,
+     "endSeconds": 1.1099999999999994,
+     "previewTimeSeconds": 0.8699999999999992
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1099999999999994,
+     "endSeconds": 1.67,
+     "previewTimeSeconds": 1.1099999999999994
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.67,
+     "endSeconds": 2.209999999999999,
+     "previewTimeSeconds": 1.67
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 320.0000000000003,
+    "effortEnd": 1109.9999999999995,
+    "returnStart": 1109.9999999999995,
+    "returnEnd": 2208.999999999999,
+    "duration": 2209.999999999999
+   },
+   "detailExplanation": "坐直挺胸，两肘贴在腰侧弯成直角，双手握住弹力带两端，以肘为轴让前臂向外打开，再慢慢收回到身前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：手肘离开身体往外抬。\n想象腋下夹着一条毛巾，整个过程上臂不离开体侧；拉不开时换一根更松的弹力带。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "冈下肌",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "5dd2518de38108679c04ff87",
+  "title": "坐姿弹力带高位划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5dd2518de38108679c04ff87",
+   "title": "坐姿弹力带高位划船",
+   "summary": "垫上直腿坐 · 正握 · 手肘向两侧抬平后拉到胸前",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "直腿坐稳，带子套在脚掌上，掌心朝下握住。手肘向身体两侧抬到与肩差不多高，沿水平方向往后拉，让上臂和肩膀连成一线、手停在胸前，再慢慢伸回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "身体后仰借力",
+     "detail": "换轻一点的带子，躯干保持竖直不动，只用手臂和肩胛往后拉。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd2518de38108679c04ff87",
+   "resource": "5dd2518de38108679c04ff87.html",
+   "durationSeconds": 2.65,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.33999999999999986,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "直腿坐稳，带子套在脚掌上，掌心朝下握住。手肘向身体两侧抬到与肩差不多高，沿水平方向往后拉，让上臂和肩膀连成一线、手停在胸前，再慢慢伸回。",
+     "startSeconds": 0.33999999999999986,
+     "endSeconds": 1.0900000000000003,
+     "previewTimeSeconds": 0.33999999999999986
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0900000000000003,
+     "endSeconds": 1.3299999999999996,
+     "previewTimeSeconds": 1.0900000000000003
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3299999999999996,
+     "endSeconds": 1.9899999999999998,
+     "previewTimeSeconds": 1.3299999999999996
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9899999999999998,
+     "endSeconds": 2.65,
+     "previewTimeSeconds": 1.9899999999999998
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 339.9999999999999,
+    "effortEnd": 1329.9999999999995,
+    "returnStart": 1329.9999999999995,
+    "returnEnd": 2649,
+    "duration": 2650
+   },
+   "detailExplanation": "直腿坐稳，带子套在脚掌上，掌心朝下握住。手肘向身体两侧抬到与肩差不多高，沿水平方向往后拉，让上臂和肩膀连成一线、手停在胸前，再慢慢伸回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：身体后仰借力。\n换轻一点的带子，躯干保持竖直不动，只用手臂和肩胛往后拉。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "上背部",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "5dd25005e38108679c04ef8e",
+  "title": "坐姿弹力带划船",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-5dd25005e38108679c04ef8e",
+   "title": "坐姿弹力带划船",
+   "summary": "垫上直腿坐 · 带子套脚底 · 对握水平拉向腹部",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐直、双腿并拢伸直，带子绕过脚掌。两手拳心相对伸向脚的方向，先把肩胛往后收，再屈肘贴着身体把手拉到肚脐两侧，停一下慢慢送回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "含胸弓背往前够",
+     "detail": "坐高一点，胸口打开、腰背立直，送回时只伸手臂，躯干不要跟着向前趴。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd25005e38108679c04ef8e",
+   "resource": "5dd25005e38108679c04ef8e.html",
+   "durationSeconds": 2.8400000000000003,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.33999999999999986,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐直、双腿并拢伸直，带子绕过脚掌。两手拳心相对伸向脚的方向，先把肩胛往后收，再屈肘贴着身体把手拉到肚脐两侧，停一下慢慢送回。",
+     "startSeconds": 0.33999999999999986,
+     "endSeconds": 1.1400000000000001,
+     "previewTimeSeconds": 0.33999999999999986
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.1400000000000001,
+     "endSeconds": 1.4200000000000004,
+     "previewTimeSeconds": 1.1400000000000001
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.4200000000000004,
+     "endSeconds": 2.14,
+     "previewTimeSeconds": 1.4200000000000004
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.14,
+     "endSeconds": 2.8400000000000003,
+     "previewTimeSeconds": 2.14
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 339.9999999999999,
+    "effortEnd": 1420.0000000000005,
+    "returnStart": 1420.0000000000005,
+    "returnEnd": 2839.0000000000005,
+    "duration": 2840.0000000000005
+   },
+   "detailExplanation": "坐直、双腿并拢伸直，带子绕过脚掌。两手拳心相对伸向脚的方向，先把肩胛往后收，再屈肘贴着身体把手拉到肚脐两侧，停一下慢慢送回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：含胸弓背往前够。\n坐高一点，胸口打开、腰背立直，送回时只伸手臂，躯干不要跟着向前趴。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "中背部"
+   ]
+  }
+ },
+ {
+  "id": "5dd262dfe7ea5d03d90345f0",
+  "title": "坐姿弹力带扩胸",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "垫高物",
+   "弹力带"
+  ],
+  "lesson": {
+   "id": "back-5dd262dfe7ea5d03d90345f0",
+   "title": "坐姿弹力带扩胸",
+   "summary": "坐在椅子上 · 双臂伸直从身前水平拉开到两侧",
+   "equipment": "垫高物、弹力带",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐稳挺直上身，双臂在胸前伸直与肩同高握住弹力带，肩胛向中间夹，把手臂水平拉到身体两侧呈 T 形，再控制着回到身前。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉开时肩膀耸起",
+     "detail": "先把肩膀往下压再拉开，脖子保持放松；阻力太大耸肩时换轻一点的弹力带。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-5dd262dfe7ea5d03d90345f0",
+   "resource": "5dd262dfe7ea5d03d90345f0.html",
+   "durationSeconds": 2.25,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.25,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐稳挺直上身，双臂在胸前伸直与肩同高握住弹力带，肩胛向中间夹，把手臂水平拉到身体两侧呈 T 形，再控制着回到身前。",
+     "startSeconds": 0.25,
+     "endSeconds": 0.75,
+     "previewTimeSeconds": 0.25
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.75,
+     "endSeconds": 0.9699999999999989,
+     "previewTimeSeconds": 0.75
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9699999999999989,
+     "endSeconds": 1.549999999999999,
+     "previewTimeSeconds": 0.9699999999999989
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.549999999999999,
+     "endSeconds": 2.25,
+     "previewTimeSeconds": 1.549999999999999
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 250,
+    "effortEnd": 969.9999999999989,
+    "returnStart": 969.9999999999989,
+    "returnEnd": 2249,
+    "duration": 2250
+   },
+   "detailExplanation": "坐稳挺直上身，双臂在胸前伸直与肩同高握住弹力带，肩胛向中间夹，把手臂水平拉到身体两侧呈 T 形，再控制着回到身前。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉开时肩膀耸起。\n先把肩膀往下压再拉开，脖子保持放松；阻力太大耸肩时换轻一点的弹力带。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "菱形肌",
+    "斜方肌中束",
+    "三角肌后束"
+   ]
+  }
+ },
+ {
+  "id": "595f4e25ff247f33e297eac3",
+  "title": "坐姿弹力绳交替下拉",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e25ff247f33e297eac3",
+   "title": "坐姿弹力绳交替下拉",
+   "summary": "坐在垫上、脚抵门 · 弹力绳挂在门顶 · 右手、左手轮流斜向下拉",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐在垫上屈膝、脚掌抵门，腰背挺直；两手拳心朝前握住门顶垂下的手柄，一侧手肘斜向下收到体侧、停一下再送回，换另一侧，左右轮流。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "拉一侧时身体跟着歪",
+     "detail": "换一根更轻的弹力绳，坐稳后躯干保持正直，拉哪一侧就用哪一侧的背去带手肘。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e25ff247f33e297eac3",
+   "resource": "595f4e25ff247f33e297eac3.html",
+   "durationSeconds": 8.8,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.7700000000000005,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐在垫上屈膝、脚掌抵门，腰背挺直；两手拳心朝前握住门顶垂下的手柄，一侧手肘斜向下收到体侧、停一下再送回，换另一侧，左右轮流。",
+     "startSeconds": 0.7700000000000005,
+     "endSeconds": 1.4699999999999998,
+     "previewTimeSeconds": 0.7700000000000005
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.4699999999999998,
+     "endSeconds": 4.3999999999999995,
+     "previewTimeSeconds": 1.4699999999999998
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 4.3999999999999995,
+     "endSeconds": 5.87,
+     "previewTimeSeconds": 4.3999999999999995
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 5.87,
+     "endSeconds": 8.8,
+     "previewTimeSeconds": 5.87
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 770.0000000000005,
+    "effortEnd": 4399.999999999999,
+    "returnStart": 4399.999999999999,
+    "returnEnd": 8799,
+    "duration": 8800
+   },
+   "detailExplanation": "坐在垫上屈膝、脚掌抵门，腰背挺直；两手拳心朝前握住门顶垂下的手柄，一侧手肘斜向下收到体侧、停一下再送回，换另一侧，左右轮流。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：拉一侧时身体跟着歪。\n换一根更轻的弹力绳，坐稳后躯干保持正直，拉哪一侧就用哪一侧的背去带手肘。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
+  "id": "595f4e26ff247f33e297eac4",
+  "title": "坐姿右侧弹力绳高位下拉",
+  "group": "弹力带与悬挂带",
+  "equipment": [
+   "弹力绳"
+  ],
+  "lesson": {
+   "id": "back-595f4e26ff247f33e297eac4",
+   "title": "坐姿右侧弹力绳高位下拉",
+   "summary": "坐在垫上、脚抵门 · 弹力绳挂在门顶 · 左手举着不动、只用右手斜向下拉",
+   "equipment": "弹力绳",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "坐在垫上屈膝、脚掌抵住门，上身挺直略后仰；两手拳心朝前握住高处的手柄，左手保持举起，右肘向斜下方收到体侧，停一下再送回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "上身歪向一边借力",
+     "detail": "换轻一点的弹力绳，坐稳后躯干保持正直，只让右臂和右侧背部发力。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4e26ff247f33e297eac4",
+   "resource": "595f4e26ff247f33e297eac4.html",
+   "durationSeconds": 2.6400000000000006,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3600000000000012,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "坐在垫上屈膝、脚掌抵住门，上身挺直略后仰；两手拳心朝前握住高处的手柄，左手保持举起，右肘向斜下方收到体侧，停一下再送回。",
+     "startSeconds": 0.3600000000000012,
+     "endSeconds": 0.9600000000000009,
+     "previewTimeSeconds": 0.3600000000000012
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9600000000000009,
+     "endSeconds": 1.3200000000000003,
+     "previewTimeSeconds": 0.9600000000000009
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3200000000000003,
+     "endSeconds": 1.9600000000000009,
+     "previewTimeSeconds": 1.3200000000000003
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9600000000000009,
+     "endSeconds": 2.6400000000000006,
+     "previewTimeSeconds": 1.9600000000000009
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 360.0000000000012,
+    "effortEnd": 1320.0000000000002,
+    "returnStart": 1320.0000000000002,
+    "returnEnd": 2639.0000000000005,
+    "duration": 2640.0000000000005
+   },
+   "detailExplanation": "坐在垫上屈膝、脚掌抵住门，上身挺直略后仰；两手拳心朝前握住高处的手柄，左手保持举起，右肘向斜下方收到体侧，停一下再送回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：上身歪向一边借力。\n换轻一点的弹力绳，坐稳后躯干保持正直，只让右臂和右侧背部发力。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "背阔肌",
+    "斜方肌中下束"
+   ]
+  }
+ },
+ {
   "id": "5d28081ee7ea5d76eea531ee",
   "title": "反向健腹轮训练",
   "group": "球与小器材",
@@ -10952,6 +14786,874 @@
    "mistakeExplanation": "左：正确姿势。右：手指掐进肌肉里。\n把力道减到刚有酸胀、还能自然呼吸的程度。\n错误姿势为教学示意。",
    "primaryMuscles": [
     "斜方肌"
+   ]
+  }
+ },
+ {
+  "id": "64818a1ce5c9cb0001f770e0",
+  "title": "90° 跪姿俯卧撑",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-64818a1ce5c9cb0001f770e0",
+   "title": "90° 跪姿俯卧撑",
+   "summary": "膝在髋正下方、大腿竖直 · 双手略宽于肩",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "四点跪地，膝盖压在髋的正下方，手掌在肩下稍宽处。屈肘把上身往前下方送，额头快到垫面时推回，手臂伸直但别顶死。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "下放时腰往下塌",
+     "detail": "肚子轻轻收住，让背部从肩到髋保持平直，只用手臂和胸带着上身起落。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-64818a1ce5c9cb0001f770e0",
+   "resource": "64818a1ce5c9cb0001f770e0.html",
+   "durationSeconds": 2.5100000000000007,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.41000000000000014,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "四点跪地，膝盖压在髋的正下方，手掌在肩下稍宽处。屈肘把上身往前下方送，额头快到垫面时推回，手臂伸直但别顶死。",
+     "startSeconds": 0.41000000000000014,
+     "endSeconds": 0.96,
+     "previewTimeSeconds": 0.41000000000000014
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.96,
+     "endSeconds": 1.25,
+     "previewTimeSeconds": 0.96
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.25,
+     "endSeconds": 1.8600000000000003,
+     "previewTimeSeconds": 1.25
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.8600000000000003,
+     "endSeconds": 2.5100000000000007,
+     "previewTimeSeconds": 1.8600000000000003
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 410.0000000000001,
+    "effortEnd": 1250,
+    "returnStart": 1250,
+    "returnEnd": 2509.0000000000005,
+    "duration": 2510.0000000000005
+   },
+   "detailExplanation": "四点跪地，膝盖压在髋的正下方，手掌在肩下稍宽处。屈肘把上身往前下方送，额头快到垫面时推回，手臂伸直但别顶死。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：下放时腰往下塌。\n肚子轻轻收住，让背部从肩到髋保持平直，只用手臂和胸带着上身起落。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌",
+    "肱三头肌"
+   ]
+  }
+ },
+ {
+  "id": "6492be14d721f90001743f32",
+  "title": "90° 跪姿窄距俯卧撑",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-6492be14d721f90001743f32",
+   "title": "90° 跪姿窄距俯卧撑",
+   "summary": "膝在髋下的四点跪姿 · 双手略窄于肩、肘贴肋骨向后弯",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "四点跪稳，两手收到比肩稍窄的位置。下放时手肘擦着身体两侧往后弯，头接近垫面再撑回，顶端手臂伸直不锁死。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "手肘往两边张开",
+     "detail": "两手别放得太开，下放时让上臂贴着肋骨往脚的方向走，肘尖朝后不朝外。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-6492be14d721f90001743f32",
+   "resource": "6492be14d721f90001743f32.html",
+   "durationSeconds": 2.4899999999999993,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3999999999999999,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "四点跪稳，两手收到比肩稍窄的位置。下放时手肘擦着身体两侧往后弯，头接近垫面再撑回，顶端手臂伸直不锁死。",
+     "startSeconds": 0.3999999999999999,
+     "endSeconds": 0.9499999999999997,
+     "previewTimeSeconds": 0.3999999999999999
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9499999999999997,
+     "endSeconds": 1.2499999999999996,
+     "previewTimeSeconds": 0.9499999999999997
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.2499999999999996,
+     "endSeconds": 1.9,
+     "previewTimeSeconds": 1.2499999999999996
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.9,
+     "endSeconds": 2.4899999999999998,
+     "previewTimeSeconds": 1.9
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 399.9999999999999,
+    "effortEnd": 1249.9999999999995,
+    "returnStart": 1249.9999999999995,
+    "returnEnd": 2488.9999999999995,
+    "duration": 2489.9999999999995
+   },
+   "detailExplanation": "四点跪稳，两手收到比肩稍窄的位置。下放时手肘擦着身体两侧往后弯，头接近垫面再撑回，顶端手臂伸直不锁死。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：手肘往两边张开。\n两手别放得太开，下放时让上臂贴着肋骨往脚的方向走，肘尖朝后不朝外。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "肱三头肌",
+    "胸大肌"
+   ]
+  }
+ },
+ {
+  "id": "689091a05a170e00016dd92e",
+  "title": "弹力带跪姿俯卧撑",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-689091a05a170e00016dd92e",
+   "title": "弹力带跪姿俯卧撑",
+   "summary": "双膝跪垫、小腿抬起 · 弹力带绕过上背压在两手下",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "弹力带横过上背、两端压在掌心下，双膝跪垫，膝到头保持一条斜线；屈肘把胸口送向垫面，再顶着弹力带的阻力推回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "腰往下塌",
+     "detail": "收腹夹臀，让膝、髋、肩始终连成直线；塌腰时先减小下放幅度。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-689091a05a170e00016dd92e",
+   "resource": "689091a05a170e00016dd92e.html",
+   "durationSeconds": 2.21,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.40000000000000036,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "弹力带横过上背、两端压在掌心下，双膝跪垫，膝到头保持一条斜线；屈肘把胸口送向垫面，再顶着弹力带的阻力推回。",
+     "startSeconds": 0.40000000000000036,
+     "endSeconds": 0.8499999999999996,
+     "previewTimeSeconds": 0.40000000000000036
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.8499999999999996,
+     "endSeconds": 1.1100000000000003,
+     "previewTimeSeconds": 0.8499999999999996
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.1100000000000003,
+     "endSeconds": 1.7000000000000002,
+     "previewTimeSeconds": 1.1100000000000003
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.7000000000000002,
+     "endSeconds": 2.21,
+     "previewTimeSeconds": 1.7000000000000002
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 400.00000000000034,
+    "effortEnd": 1110.0000000000002,
+    "returnStart": 1110.0000000000002,
+    "returnEnd": 2209,
+    "duration": 2210
+   },
+   "detailExplanation": "弹力带横过上背、两端压在掌心下，双膝跪垫，膝到头保持一条斜线；屈肘把胸口送向垫面，再顶着弹力带的阻力推回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：腰往下塌。\n收腹夹臀，让膝、髋、肩始终连成直线；塌腰时先减小下放幅度。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "胸大肌",
+    "肱三头肌"
+   ]
+  }
+ },
+ {
+  "id": "54af5ef25c5f72d2058c5bd0",
+  "title": "俯卧 A 字伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-54af5ef25c5f72d2058c5bd0",
+   "title": "俯卧 A 字伸展",
+   "summary": "趴在垫上 · 双臂贴体侧向后上方抬离地面，胸口微抬",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "脸朝下趴平，两臂放在身体两边。把手臂往脚后方抬离垫面，两手向臀部上方靠拢，胸口跟着微微离地，停一下再慢慢放回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "仰头往前看",
+     "detail": "视线一直落在垫子上，后脑勺和背在一条线上，只让胸口小幅离地。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-54af5ef25c5f72d2058c5bd0",
+   "resource": "54af5ef25c5f72d2058c5bd0.html",
+   "durationSeconds": 3.250000000000001,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.4400000000000004,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "脸朝下趴平，两臂放在身体两边。把手臂往脚后方抬离垫面，两手向臀部上方靠拢，胸口跟着微微离地，停一下再慢慢放回。",
+     "startSeconds": 0.4400000000000004,
+     "endSeconds": 1.1900000000000004,
+     "previewTimeSeconds": 0.4400000000000004
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.1900000000000004,
+     "endSeconds": 1.63,
+     "previewTimeSeconds": 1.1900000000000004
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.63,
+     "endSeconds": 2.490000000000001,
+     "previewTimeSeconds": 1.63
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.490000000000001,
+     "endSeconds": 3.250000000000001,
+     "previewTimeSeconds": 2.490000000000001
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 440.0000000000004,
+    "effortEnd": 1630,
+    "returnStart": 1630,
+    "returnEnd": 3249.000000000001,
+    "duration": 3250.000000000001
+   },
+   "detailExplanation": "脸朝下趴平，两臂放在身体两边。把手臂往脚后方抬离垫面，两手向臀部上方靠拢，胸口跟着微微离地，停一下再慢慢放回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：仰头往前看。\n视线一直落在垫子上，后脑勺和背在一条线上，只让胸口小幅离地。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中部",
+    "菱形肌",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "595f4f20ff247f33e297eb8d",
+  "title": "俯卧 I 字伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-595f4f20ff247f33e297eb8d",
+   "title": "俯卧 I 字伸展",
+   "summary": "趴在垫上 · 双臂伸直举过头顶、与身体成一条线向上抬 · 顶端停留",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴平后两臂向头前伸直，拳眼朝上。肩往下沉，再把两臂整条抬离地面，胸口随之略离垫，在高处停一两秒后放下。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "靠腰把上身掀高",
+     "detail": "手臂抬到肩能控制的高度就够，肋骨下沿留在垫上，别用下背去换幅度。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4f20ff247f33e297eb8d",
+   "resource": "595f4f20ff247f33e297eb8d.html",
+   "durationSeconds": 2.7600000000000007,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.2799999999999998,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴平后两臂向头前伸直，拳眼朝上。肩往下沉，再把两臂整条抬离地面，胸口随之略离垫，在高处停一两秒后放下。",
+     "startSeconds": 0.2799999999999998,
+     "endSeconds": 0.6799999999999997,
+     "previewTimeSeconds": 0.2799999999999998
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.6799999999999997,
+     "endSeconds": 0.9199999999999995,
+     "previewTimeSeconds": 0.6799999999999997
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 0.9199999999999995,
+     "endSeconds": 1.8399999999999994,
+     "previewTimeSeconds": 0.9199999999999995
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 1.8399999999999994,
+     "endSeconds": 2.7600000000000002,
+     "previewTimeSeconds": 1.8399999999999994
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 279.99999999999983,
+    "effortEnd": 919.9999999999994,
+    "returnStart": 919.9999999999994,
+    "returnEnd": 2759.0000000000005,
+    "duration": 2760.0000000000005
+   },
+   "detailExplanation": "趴平后两臂向头前伸直，拳眼朝上。肩往下沉，再把两臂整条抬离地面，胸口随之略离垫，在高处停一两秒后放下。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：靠腰把上身掀高。\n手臂抬到肩能控制的高度就够，肋骨下沿留在垫上，别用下背去换幅度。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下部"
+   ]
+  }
+ },
+ {
+  "id": "564b0b02a9f7e955480feff6",
+  "title": "俯卧 TW 伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-564b0b02a9f7e955480feff6",
+   "title": "俯卧 TW 伸展",
+   "summary": "俯视 · 趴在垫上，两臂从侧平的 T 屈肘收成 W",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴好后两臂向两侧伸直，拳眼朝上。把手肘往腰侧拉、前臂竖起来，两肩胛骨往中间挤，成 W 后稍停，再把手臂推回侧平。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "肘没收到腰侧",
+     "detail": "收的时候想着用肘尖去找肋骨两侧，上臂贴近身体，肩胛骨才能真正夹住。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-564b0b02a9f7e955480feff6",
+   "resource": "564b0b02a9f7e955480feff6.html",
+   "durationSeconds": 4.02,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.41000000000000014,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴好后两臂向两侧伸直，拳眼朝上。把手肘往腰侧拉、前臂竖起来，两肩胛骨往中间挤，成 W 后稍停，再把手臂推回侧平。",
+     "startSeconds": 0.41000000000000014,
+     "endSeconds": 1.0099999999999998,
+     "previewTimeSeconds": 0.41000000000000014
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.0099999999999998,
+     "endSeconds": 1.3399999999999999,
+     "previewTimeSeconds": 1.0099999999999998
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.3399999999999999,
+     "endSeconds": 2.6799999999999997,
+     "previewTimeSeconds": 1.3399999999999999
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.6799999999999997,
+     "endSeconds": 4.02,
+     "previewTimeSeconds": 2.6799999999999997
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 410.0000000000001,
+    "effortEnd": 1339.9999999999998,
+    "returnStart": 1339.9999999999998,
+    "returnEnd": 4018.9999999999995,
+    "duration": 4019.9999999999995
+   },
+   "detailExplanation": "趴好后两臂向两侧伸直，拳眼朝上。把手肘往腰侧拉、前臂竖起来，两肩胛骨往中间挤，成 W 后稍停，再把手臂推回侧平。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：肘没收到腰侧。\n收的时候想着用肘尖去找肋骨两侧，上臂贴近身体，肩胛骨才能真正夹住。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中部",
+    "菱形肌"
+   ]
+  }
+ },
+ {
+  "id": "595f4efcff247f33e297eb77",
+  "title": "俯卧 YA 伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-595f4efcff247f33e297eb77",
+   "title": "俯卧 YA 伸展",
+   "summary": "俯视 · 趴在垫上，两臂伸直从头前的 Y 贴着地面上方画大弧，经 T 收到体侧成 A",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴平，两臂向头前斜上方伸直成 Y，掌心朝下。手臂保持离地，沿着身体两侧画一个大半圆一直收到大腿旁，夹紧后背再原路划回。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "手臂在头前时耸肩",
+     "detail": "划到 Y 的位置时肩头往腰的方向压，脖子留出空间，别让肩贴近耳朵。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-595f4efcff247f33e297eb77",
+   "resource": "595f4efcff247f33e297eb77.html",
+   "durationSeconds": 6.48,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.7800000000000011,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴平，两臂向头前斜上方伸直成 Y，掌心朝下。手臂保持离地，沿着身体两侧画一个大半圆一直收到大腿旁，夹紧后背再原路划回。",
+     "startSeconds": 0.7800000000000011,
+     "endSeconds": 2.08,
+     "previewTimeSeconds": 0.7800000000000011
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 2.08,
+     "endSeconds": 2.8100000000000005,
+     "previewTimeSeconds": 2.08
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 2.8100000000000005,
+     "endSeconds": 4.210000000000001,
+     "previewTimeSeconds": 2.8100000000000005
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 4.210000000000001,
+     "endSeconds": 6.48,
+     "previewTimeSeconds": 4.210000000000001
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 780.0000000000011,
+    "effortEnd": 2810.0000000000005,
+    "returnStart": 2810.0000000000005,
+    "returnEnd": 6479,
+    "duration": 6480
+   },
+   "detailExplanation": "趴平，两臂向头前斜上方伸直成 Y，掌心朝下。手臂保持离地，沿着身体两侧画一个大半圆一直收到大腿旁，夹紧后背再原路划回。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：手臂在头前时耸肩。\n划到 Y 的位置时肩头往腰的方向压，脖子留出空间，别让肩贴近耳朵。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下部",
+    "背阔肌"
+   ]
+  }
+ },
+ {
+  "id": "586cfd9c124816784056bf74",
+  "title": "俯卧 YT 伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-586cfd9c124816784056bf74",
+   "title": "俯卧 YT 伸展",
+   "summary": "俯视 · 趴在垫上，两臂伸直从 Y 向两侧打开到 T 停住，再回到 Y",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴平，两臂斜向头前成 Y，拳眼朝上。手臂离地往两侧打开，到与肩同高的 T 就停，感受两块肩胛骨靠拢，再慢慢回到 Y。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "打开时越过 T 继续往腰收",
+     "detail": "手臂到肩膀正侧面就停住，靠肩胛骨夹紧来发力，不要一路划到身体两侧。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-586cfd9c124816784056bf74",
+   "resource": "586cfd9c124816784056bf74.html",
+   "durationSeconds": 3.8599999999999994,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3800000000000008,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴平，两臂斜向头前成 Y，拳眼朝上。手臂离地往两侧打开，到与肩同高的 T 就停，感受两块肩胛骨靠拢，再慢慢回到 Y。",
+     "startSeconds": 0.3800000000000008,
+     "endSeconds": 0.9800000000000004,
+     "previewTimeSeconds": 0.3800000000000008
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 0.9800000000000004,
+     "endSeconds": 1.290000000000001,
+     "previewTimeSeconds": 0.9800000000000004
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.290000000000001,
+     "endSeconds": 2.5700000000000003,
+     "previewTimeSeconds": 1.290000000000001
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.5700000000000003,
+     "endSeconds": 3.8599999999999994,
+     "previewTimeSeconds": 2.5700000000000003
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 380.0000000000008,
+    "effortEnd": 1290.000000000001,
+    "returnStart": 1290.000000000001,
+    "returnEnd": 3858.9999999999995,
+    "duration": 3859.9999999999995
+   },
+   "detailExplanation": "趴平，两臂斜向头前成 Y，拳眼朝上。手臂离地往两侧打开，到与肩同高的 T 就停，感受两块肩胛骨靠拢，再慢慢回到 Y。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：打开时越过 T 继续往腰收。\n手臂到肩膀正侧面就停住，靠肩胛骨夹紧来发力，不要一路划到身体两侧。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下部"
+   ]
+  }
+ },
+ {
+  "id": "586cfd8c124816784056bf2e",
+  "title": "俯卧 YW 伸展",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-586cfd8c124816784056bf2e",
+   "title": "俯卧 YW 伸展",
+   "summary": "俯视 · 趴在垫上，两臂从头前伸直的 Y 屈肘向下拉，肘贴到腰侧成 W",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "趴平，两臂伸直斜举在头前成 Y，拳眼朝上。手臂离地，把手肘往下拉向腰两侧，前臂保持竖起成 W，后背中间挤紧，再伸直推回 Y。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "只弯肘，上臂没拉下来",
+     "detail": "动作的重点是肘往腰的方向走，上臂要从头侧一路收到身体两旁，前臂只是跟着竖起来。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-586cfd8c124816784056bf2e",
+   "resource": "586cfd8c124816784056bf2e.html",
+   "durationSeconds": 5.109999999999999,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.5999999999999996,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "趴平，两臂伸直斜举在头前成 Y，拳眼朝上。手臂离地，把手肘往下拉向腰两侧，前臂保持竖起成 W，后背中间挤紧，再伸直推回 Y。",
+     "startSeconds": 0.5999999999999996,
+     "endSeconds": 1.5,
+     "previewTimeSeconds": 0.5999999999999996
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.5,
+     "endSeconds": 1.96,
+     "previewTimeSeconds": 1.5
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.96,
+     "endSeconds": 3.01,
+     "previewTimeSeconds": 1.96
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 3.01,
+     "endSeconds": 5.109999999999999,
+     "previewTimeSeconds": 3.01
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 599.9999999999997,
+    "effortEnd": 1960,
+    "returnStart": 1960,
+    "returnEnd": 5108.999999999999,
+    "duration": 5109.999999999999
+   },
+   "detailExplanation": "趴平，两臂伸直斜举在头前成 Y，拳眼朝上。手臂离地，把手肘往下拉向腰两侧，前臂保持竖起成 W，后背中间挤紧，再伸直推回 Y。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：只弯肘，上臂没拉下来。\n动作的重点是肘往腰的方向走，上臂要从头侧一路收到身体两旁，前臂只是跟着竖起来。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "斜方肌中下部",
+    "菱形肌"
+   ]
+  }
+ },
+ {
+  "id": "54af5ef25c5f72d2058c5c0f",
+  "title": "俯卧挺身",
+  "group": "徒手",
+  "equipment": [],
+  "lesson": {
+   "id": "back-54af5ef25c5f72d2058c5c0f",
+   "title": "俯卧挺身",
+   "summary": "趴在垫上 · 双手扶耳、肘向两侧打开 · 腿不离地，只把胸口抬起",
+   "equipment": "无需器械",
+   "origin": "supplemental",
+   "dosage": "本页用于动作学习；组数和次数按你的计划。",
+   "frames": [],
+   "preparation": [],
+   "steps": [
+    {
+     "title": "动作要点",
+     "detail": "脸朝下趴好，指尖轻扶耳侧、两肘向外张开。腿和骨盆压住垫子，用后背把胸口抬起来，在高处停一拍，再慢慢落下。"
+    }
+   ],
+   "cues": [],
+   "mistakes": [
+    {
+     "title": "落下后全身瘫在垫上",
+     "detail": "回到底部时胸口只是轻触垫面，手仍扶在耳边、背部保持收紧，紧接着做下一次。"
+    }
+   ],
+   "supplements": [],
+   "checks": [],
+   "references": []
+  },
+  "animation": {
+   "lessonID": "back-54af5ef25c5f72d2058c5c0f",
+   "resource": "54af5ef25c5f72d2058c5c0f.html",
+   "durationSeconds": 2.95,
+   "steps": [
+    {
+     "title": "起始",
+     "instruction": "摆好起始姿势，保持支撑稳定。",
+     "startSeconds": 0,
+     "endSeconds": 0.3700000000000001,
+     "previewTimeSeconds": 0
+    },
+    {
+     "title": "发力",
+     "instruction": "脸朝下趴好，指尖轻扶耳侧、两肘向外张开。腿和骨盆压住垫子，用后背把胸口抬起来，在高处停一拍，再慢慢落下。",
+     "startSeconds": 0.3700000000000001,
+     "endSeconds": 1.12,
+     "previewTimeSeconds": 0.3700000000000001
+    },
+    {
+     "title": "到位",
+     "instruction": "在动作终点稍作控制，保持姿势稳定。",
+     "startSeconds": 1.12,
+     "endSeconds": 1.4699999999999998,
+     "previewTimeSeconds": 1.12
+    },
+    {
+     "title": "还原",
+     "instruction": "沿原路线缓慢还原，不要借惯性。",
+     "startSeconds": 1.4699999999999998,
+     "endSeconds": 2.2700000000000005,
+     "previewTimeSeconds": 1.4699999999999998
+    },
+    {
+     "title": "回到起点",
+     "instruction": "回到起始姿势，准备下一次。",
+     "startSeconds": 2.2700000000000005,
+     "endSeconds": 2.95,
+     "previewTimeSeconds": 2.2700000000000005
+    }
+   ],
+   "timingMilliseconds": {
+    "effortStart": 370.0000000000001,
+    "effortEnd": 1469.9999999999998,
+    "returnStart": 1469.9999999999998,
+    "returnEnd": 2949,
+    "duration": 2950
+   },
+   "detailExplanation": "脸朝下趴好，指尖轻扶耳侧、两肘向外张开。腿和骨盆压住垫子，用后背把胸口抬起来，在高处停一拍，再慢慢落下。\n四幅图依次是起始、移动中、终点和返回。红色仅为主要肌群示意。",
+   "mistakeExplanation": "左：正确姿势。右：落下后全身瘫在垫上。\n回到底部时胸口只是轻触垫面，手仍扶在耳边、背部保持收紧，紧接着做下一次。\n错误姿势为教学示意。",
+   "primaryMuscles": [
+    "竖脊肌"
    ]
   }
  },

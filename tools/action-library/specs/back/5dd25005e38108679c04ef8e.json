@@ -1,0 +1,154 @@
+{
+  "sourceID": "5dd25005e38108679c04ef8e",
+  "sourceName": "坐姿弹力带划船",
+  "part": "back",
+  "title": "坐姿弹力带划船",
+  "variant": "垫上直腿坐 · 带子套脚底 · 对握水平拉向腹部 · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    3.56,
+    3.9,
+    4.7,
+    4.98,
+    5.7,
+    6.4
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 2,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 64,
+          "el": 6,
+          "f": 1
+        },
+        "far": {
+          "sh": 64,
+          "el": 6,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 92,
+          "knee": 0,
+          "ankle": 15
+        },
+        "far": {
+          "hip": 92,
+          "knee": 0,
+          "ankle": 15
+        }
+      }
+    },
+    "1": {
+      "pelvis": -2,
+      "lumbar": 0,
+      "thorax": -5,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": -30,
+          "el": 118,
+          "f": 1
+        },
+        "far": {
+          "sh": -30,
+          "el": 118,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 88,
+          "knee": 0,
+          "ankle": 15
+        },
+        "far": {
+          "hip": 88,
+          "knee": 0,
+          "ankle": 15
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -70,
+      "y": -31
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -175,
+      "length": 360
+    },
+    {
+      "type": "cable",
+      "anchor": {
+        "x": 118,
+        "y": -48
+      },
+      "hands": [
+        "near",
+        "far"
+      ],
+      "style": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboid",
+      "trap.mid"
+    ],
+    "secondary": [
+      "teres",
+      "deltoid.post",
+      "biceps"
+    ]
+  },
+  "primaryNames": [
+    "背阔肌",
+    "中背部"
+  ],
+  "cue": "坐直、双腿并拢伸直，带子绕过脚掌。两手拳心相对伸向脚的方向，先把肩胛往后收，再屈肘贴着身体把手拉到肚脐两侧，停一下慢慢送回。",
+  "mistake": {
+    "title": "含胸弓背往前够",
+    "fix": "坐高一点，胸口打开、腰背立直，送回时只伸手臂，躯干不要跟着向前趴。",
+    "basis": "资料常见错误：弓腰、肘部未夹紧。",
+    "level": 0.1,
+    "override": {
+      "lumbar": 20,
+      "thorax": 16,
+      "neck": 4,
+      "arms": {
+        "near": {
+          "sh": 92,
+          "el": 6
+        },
+        "far": {
+          "sh": 92,
+          "el": 6
+        }
+      }
+    }
+  },
+  "observation": "原片前约 9.5 秒为正侧面、人物朝右，之后切到斜后方。选侧面段第 2 次：3.56 秒手臂前伸、手在小腿上方，4.98 秒手肘收到身体后方、手在腹部两侧，6.40 秒伸回。人物坐在瑜伽垫上，双腿并拢伸直，弹力带绕在脚掌上，上身基本竖直，拉到底时略微后靠。弹力带用 cable 的 band 样式，固定点放在脚掌处。角度为人工拟合。"
+}

@@ -1,0 +1,175 @@
+{
+  "sourceID": "5dd2518de38108679c04ff87",
+  "sourceName": "坐姿弹力带高位划船",
+  "part": "back",
+  "title": "坐姿弹力带高位划船",
+  "variant": "垫上直腿坐 · 正握 · 手肘向两侧抬平后拉到胸前 · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    3.31,
+    3.65,
+    4.4,
+    4.64,
+    5.3,
+    5.96
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 0,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 66,
+          "el": 6,
+          "f": 1
+        },
+        "far": {
+          "sh": 66,
+          "el": 6,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        },
+        "far": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        }
+      }
+    },
+    "0.5": {
+      "pelvis": 0,
+      "lumbar": 0,
+      "thorax": -2,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 20,
+          "el": 95,
+          "f": 0.75
+        },
+        "far": {
+          "sh": 20,
+          "el": 95,
+          "f": 0.75
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        },
+        "far": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        }
+      }
+    },
+    "1": {
+      "pelvis": 0,
+      "lumbar": 0,
+      "thorax": -5,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": -70,
+          "el": 150,
+          "f": 0.5
+        },
+        "far": {
+          "sh": -70,
+          "el": 150,
+          "f": 0.5
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        },
+        "far": {
+          "hip": 90,
+          "knee": 0,
+          "ankle": 15
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -70,
+      "y": -31
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -175,
+      "length": 360
+    },
+    {
+      "type": "cable",
+      "anchor": {
+        "x": 118,
+        "y": -48
+      },
+      "hands": [
+        "near",
+        "far"
+      ],
+      "style": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "trap.mid",
+      "rhomboid",
+      "deltoid.post"
+    ],
+    "secondary": [
+      "infraspinatus",
+      "trap.upper",
+      "lats"
+    ]
+  },
+  "primaryNames": [
+    "上背部",
+    "中背部"
+  ],
+  "cue": "直腿坐稳，带子套在脚掌上，掌心朝下握住。手肘向身体两侧抬到与肩差不多高，沿水平方向往后拉，让上臂和肩膀连成一线、手停在胸前，再慢慢伸回。",
+  "mistake": {
+    "title": "身体后仰借力",
+    "fix": "换轻一点的带子，躯干保持竖直不动，只用手臂和肩胛往后拉。",
+    "basis": "资料常见错误：肩关节或身体前后晃动借力。",
+    "level": 1,
+    "override": {
+      "lumbar": -12,
+      "thorax": -14,
+      "neck": -20
+    }
+  },
+  "observation": "原片前约 9.5 秒为正侧面、人物朝右，之后切到斜前方。选侧面段第 2 次：3.31 秒手臂前伸略低于肩、手在小腿上方，4.64 秒手肘拉到身体后方且接近肩高、手停在胸前，5.96 秒伸回。斜前方段能看到两肘向两侧张开、上臂接近水平；侧面看不出张开，用上臂透视缩短 f 0.5 表示，并加 0.5 中间姿态让手沿水平线后拉。与坐姿划船的区别是握法正握、肘高且外开、手停在胸前而不是腹部。弹力带用 cable 的 band 样式，固定点在脚掌处。角度为人工拟合。"
+}

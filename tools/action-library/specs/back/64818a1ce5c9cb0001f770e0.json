@@ -1,0 +1,157 @@
+{
+  "sourceID": "64818a1ce5c9cb0001f770e0",
+  "sourceName": "90° 跪姿俯卧撑",
+  "part": "back",
+  "title": "90° 跪姿俯卧撑",
+  "variant": "膝在髋正下方、大腿竖直 · 双手略宽于肩 · 侧面",
+  "view": "side",
+  "mirror": true,
+  "hands": {
+    "near": "open",
+    "far": "open"
+  },
+  "times": [
+    5.64,
+    6.05,
+    6.6,
+    6.89,
+    7.5,
+    8.15
+  ],
+  "levels": [
+    0,
+    0.4,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 80,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -10,
+      "head": 0,
+      "legs": {
+        "near": {
+          "hip": 82,
+          "knee": 100,
+          "ankle": 5
+        },
+        "far": {
+          "hip": 82,
+          "knee": 100,
+          "ankle": 5
+        }
+      },
+      "arms": {
+        "near": {
+          "f": 1
+        },
+        "far": {
+          "f": 1
+        }
+      }
+    },
+    "1": {
+      "pelvis": 108,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -8,
+      "head": 0,
+      "legs": {
+        "near": {
+          "hip": 100,
+          "knee": 100,
+          "ankle": 5
+        },
+        "far": {
+          "hip": 100,
+          "knee": 100,
+          "ankle": 5
+        }
+      },
+      "arms": {
+        "near": {
+          "f": 0.6
+        },
+        "far": {
+          "f": 0.6
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "knee",
+    "side": "near",
+    "at": {
+      "x": -40,
+      "y": -8
+    }
+  },
+  "contacts": {
+    "hand": {
+      "near": {
+        "from": "shoulder",
+        "atLevel": 0,
+        "dx": 4,
+        "y": -5,
+        "flat": true,
+        "bend": -1
+      },
+      "far": {
+        "from": "shoulder",
+        "atLevel": 0,
+        "dx": 4,
+        "y": -5,
+        "flat": true,
+        "bend": -1
+      }
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -175,
+      "length": 330
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "pec.lower",
+      "pec.upper"
+    ],
+    "secondary": [
+      "triceps.long",
+      "triceps.lat",
+      "deltoid.ant",
+      "serratus"
+    ]
+  },
+  "primaryNames": [
+    "胸大肌",
+    "肱三头肌"
+  ],
+  "cue": "四点跪地，膝盖压在髋的正下方，手掌在肩下稍宽处。屈肘把上身往前下方送，额头快到垫面时推回，手臂伸直但别顶死。",
+  "mistake": {
+    "title": "下放时腰往下塌",
+    "fix": "肚子轻轻收住，让背部从肩到髋保持平直，只用手臂和胸带着上身起落。",
+    "basis": "通用训练常识：跪姿俯卧撑下放时腹部放松会塌腰，腰椎受压。",
+    "level": 0.6,
+    "override": {
+      "pelvis": 100,
+      "lumbar": -26,
+      "thorax": -6,
+      "arms": {
+        "near": {
+          "f": 1
+        },
+        "far": {
+          "f": 1
+        }
+      }
+    }
+  },
+  "observation": "前 8 秒是侧面机位，人物头朝画面左侧；8 秒后换成斜前方机位，没用。四点跪姿：膝盖在髋正下方、大腿基本竖直，小腿平贴垫子、脚尖勾起踩垫。取 5.64 秒手臂伸直的顶端，6.89 秒屈肘、头快贴垫、肩比髋低，8.15 秒回到顶端。下放时髋基本停在膝上方，所以躯干由略高于水平变为头低。侧面看不出手比肩宽多少，只按资料写略宽于肩，手放在肩正下方。"
+}

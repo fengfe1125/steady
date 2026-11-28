@@ -557,5 +557,242 @@
  "5f509beb627efb45267b6e70": {
   "digest": "ab0268595995bf29022f8bf96b5e5e38dac63db6a78eb6a7af4cb1c13569623a",
   "status": "approved"
+ },
+ "66b0793f4ebbe70001d489ef": {
+  "digest": "048f951ff4071b248a1ba28acfa4e46cfaa2d0ab0e6a8450f98bc7eb1602dc3f",
+  "status": "approved"
+ },
+ "68905671e97dfc0001644c4c": {
+  "digest": "b66da0080a84ac07b2a9d8ace59e3153e6b70d92f212ef3c31de6ab097b44daa",
+  "status": "approved"
+ },
+ "5dd262dfe7ea5d03d90345f0": {
+  "digest": "ba997f4cef54f6f4ce91af7b48715a8f33300d9a30b0a8ffce17146e96b84f98",
+  "status": "approved"
+ },
+ "595f4c86ff247f33e297e9ec": {
+  "digest": "e2ca6b071263be9d7aee4290e364d6b8393810abb4b6cba9df07c7a5e9bbac88",
+  "status": "approved"
+ },
+ "5d9c5fc2e7ea5d4a7833fd08": {
+  "digest": "6cb56830ca4848ce48ad4e5a36d34c74ddcc0103f61d2c0a25f2dd8104851812",
+  "status": "approved"
+ },
+ "5d9c6772e381084649a09953": {
+  "digest": "2e5357ba701756176a7f9144c1227ce63f1d55cff37a508aa8c18dd165eabf8b",
+  "status": "approved"
+ },
+ "595f4c78ff247f33e297e9e3": {
+  "digest": "a1182a24b0c00e6d68b621a526daa36de9be518816dc0e764d0419850f866c31",
+  "status": "approved"
+ },
+ "564b0b02a9f7e955480feffe": {
+  "digest": "1137b5551ec8b627547f8425c84c9ac9ada7d0d1204204cc11a69256bf15e4be",
+  "status": "approved"
+ },
+ "5dd2166ce7ea5d03d9002647": {
+  "digest": "fbd1bc782d506936988f277b2c4f15241ed00d684e32beb1930e61ecaed0a371",
+  "status": "approved"
+ },
+ "5d9d48f9e381084649a0a121": {
+  "digest": "22ee72bfe93d2bf0e0d772424fca30f9e9e55131eb17b2bddafa89550c7245b2",
+  "status": "approved"
+ },
+ "5dd2141ae38108679c0298b3": {
+  "digest": "58a90050b4eda950623e1468a45db894317ca481e6f83cd05f2a3f657cdf3b48",
+  "status": "approved"
+ },
+ "5dd2119de7ea5d03d9fff48a": {
+  "digest": "da6ff92feb9243d06703725172bc13a6214b018f3223389bfbcce4cf21f277f2",
+  "status": "approved"
+ },
+ "5d9d4ad9e7ea5d4a78340739": {
+  "digest": "a979b035b822180595d40bbe77eb5715b1bcae8b8c2d12ed0bd9fab32ab5e57d",
+  "status": "approved"
+ },
+ "5dd26b62e38108679c0608d3": {
+  "digest": "2ce97f61259e07f496a282a136c509bee3d3234599abc7547c1b014f76a47a91",
+  "status": "rejected",
+  "note": "原片是坐姿俯身、胸口贴近大腿，现在背面图里躯干是直立的，看起来像坐直做弹力带开合。改成侧面视角画出俯身（躯干接近水平、胸口靠近大腿、头低于肩），手臂向外打开用侧面里的上下摆幅表现，并在 observation 里说明；或保留背面但让躯干明显前倾、头部沉到肩线以下。"
+ },
+ "5dd25005e38108679c04ef8e": {
+  "digest": "5c6e57fda421baa6f1821d0361d804ca1cd2b5676ddda73e6bb16782f03ec127",
+  "status": "approved"
+ },
+ "5dd2518de38108679c04ff87": {
+  "digest": "d0d3b697714d92fd11ff0bf5064cb343ebe59454f6dd8150b5c281df64a4230b",
+  "status": "approved"
+ },
+ "5dd20c3be7ea5d03d9ffbb75": {
+  "digest": "3c0048856260974d7925fc362186616cc26eaf33b93c25202898671026660697",
+  "status": "approved"
+ },
+ "5dd207d9e7ea5d03d9ff8c4b": {
+  "digest": "e71bb363f53aac200ac07ae418af2cf3031cb87ef7607415a2d8dd0bb70efe8d",
+  "status": "approved"
+ },
+ "68909177e97dfc0001663d7c": {
+  "digest": "ea78acb5e714980d596093549bf0a984e9a075132672d841ffd5685b8318e334",
+  "status": "approved"
+ },
+ "662a140d0cc0370001df4fbf": {
+  "digest": "87321ab5057cefc7dbafb2a6c4d3e6e73ace05a17079d6780304108f90c78024",
+  "status": "approved"
+ },
+ "56038745331e338262f3d349": {
+  "digest": "e353a81487dd887ea2c64c36ed8fcec2047d3d36c08114960f012efc7dfdafda",
+  "status": "approved"
+ },
+ "689091a05a170e00016dd92e": {
+  "digest": "a35cd046c9670039a7b3d279e0185ddd3567ae4b486e280c2f3ed8edbd4b1060",
+  "status": "approved"
+ },
+ "662a127b0cc0370001df3e89": {
+  "digest": "2a66e7983d8dca2841790989b3982bfebda9a17294987b90b225fbff4e17e91e",
+  "status": "approved"
+ },
+ "662a12c2df32480001bf6a7e": {
+  "digest": "a4b56a2979107ac73c18138f7c424d3902868adf33d40dbcfdfc0903bc13b791",
+  "status": "approved"
+ },
+ "5d9d5ef8e7ea5d4a78340d09": {
+  "digest": "6d82a4ea46031c992369ac2d53c0483d6925cfe5d80b2746083cbe8555681efd",
+  "status": "rejected",
+  "note": "原片双手之间拉着一根弹力带，动画里没有画。弹力带两端都在手上，可以画（参考已通过的 lane-16/06 弹力带颈后伸展、lane-17/08 弹力带双臂开合的写法），请补上。"
+ },
+ "662a11e00cc0370001df37bb": {
+  "digest": "2e0d1e8cb7afac37accf074128355ab6f0a77aae4d92a33b939e8839aa90827b",
+  "status": "approved"
+ },
+ "662a145ba1be1200017af3b4": {
+  "digest": "a35035c13c432515f8dda870380fff355e44bfd283f20ab3e55a3834832541ea",
+  "status": "approved"
+ },
+ "595f4e18ff247f33e297eaaf": {
+  "digest": "f16bc0fa0559011a76699e8bb62c4ab23014bda0dc008a778bad0975dcc36830",
+  "status": "approved"
+ },
+ "595f4e26ff247f33e297eac4": {
+  "digest": "6a929f5c5d0aab0291d6b9d7948ab0112262adf61921c72e5b681d3143ee97bb",
+  "status": "approved"
+ },
+ "595f4e25ff247f33e297eac3": {
+  "digest": "09371e13340a090abfc6d334b1509ebf62cbbc27f93736eb988ee2526e8f9d4f",
+  "status": "approved"
+ },
+ "5b90fb1bd734a219f8e0106c": {
+  "digest": "9063b56bd013f28c755f7ce3ba49ad38c6087781c1c3c084ccc32258273b5734",
+  "status": "approved"
+ },
+ "5b90fadda29e342ee240f408": {
+  "digest": "4ac02fcf3bcfc8706b01a4be9ebef25c3ba6d2340d9298ee972735e2b37a8937",
+  "status": "approved"
+ },
+ "595f4e17ff247f33e297eaad": {
+  "digest": "2d5379e7e19ac077d1a2a6a350d695640c5bc921d2dc1530300b5e41e7274832",
+  "status": "approved"
+ },
+ "595f4e20ff247f33e297eab9": {
+  "digest": "5d94de11a1b72a88b4c80a6436d265e35148bc91fbc95ea0927cf9adbac7f4d8",
+  "status": "approved"
+ },
+ "595f4e09ff247f33e297ea9d": {
+  "digest": "3c3128f704d613a4704f14743b293162829fb7166a9c751a6e7c48176c7018d8",
+  "status": "approved"
+ },
+ "595f4e1fff247f33e297eab7": {
+  "digest": "61ed2dd88b89eab10e86981363d26f26ef37a7b1bea034eedac13dd95be82bc6",
+  "status": "approved"
+ },
+ "66b08543556844000182257e": {
+  "digest": "45341eca032d357d318df7d6f7c2bd3386c7beef26c511dd986de662b22a46f9",
+  "status": "rejected",
+  "note": "原片终点是深弓步：前膝约 90°、后膝接近地面，双臂举过头顶拉住悬挂带。现在只是站着前倾、后腿伸直，看不出弓步，侧伸展也看不出来。请按原片画出深弓步；侧向伸展在侧面看不出时，改用背面视角表现躯干向一侧侧屈。"
+ },
+ "66b084ca5568440001821e01": {
+  "digest": "1c696833319cd83086549bf4a6a2ec179c9ca3fd1824090eee20c34120a8ac1f",
+  "status": "rejected",
+  "note": "原片终点是深弓步：前膝约 90°、后膝接近地面，躯干后仰、双臂过头拉住悬挂带。现在只是站着前倾、后腿伸直，看不出弓步，也看不出脊柱伸展。请按原片画出深弓步和躯干后仰。"
+ },
+ "66b08b0cf370cc0001dec608": {
+  "digest": "b338e2343c8e69783b2aa1cef9105301ae921944f13b6254b5e7017ac7400374",
+  "status": "approved"
+ },
+ "66b084f3d835de0001adf8a1": {
+  "digest": "577de3adfdd276f7b40724924290e378de3119341fcac7761e04349986b5b244",
+  "status": "approved"
+ },
+ "66b07aa7f370cc0001ddc233": {
+  "digest": "12057c34634a991413c5241b75327359ce2f2ea8d2d3c893e71e928c8854beb0",
+  "status": "approved"
+ },
+ "66b087145568440001824573": {
+  "digest": "da2016b48f7ce132fb2fbdbddd24a27e38346714ef9048873a435f57a5d95ee7",
+  "status": "approved"
+ },
+ "5b90fbe7d734a219f8e010ae": {
+  "digest": "c1af29a0598f8f517937305c23b8542f2ae4cdbde15946b0a1e135be9a8df080",
+  "status": "approved"
+ },
+ "66b089d0f370cc0001deac9f": {
+  "digest": "99c4ff79efb6e5da55c2e3ac3e5feda3c2e6f850bf77b4cec077394499005f38",
+  "status": "approved"
+ },
+ "66b08ae7f370cc0001dec2d3": {
+  "digest": "ac5f0285fbb1a2e3864b8ebab01c647ec0a135f0bad9194f05942c42b9431929",
+  "status": "approved"
+ },
+ "5b90fca5d734a219f8e010d2": {
+  "digest": "4c8edac6c41f6acdcd53985463ecdd40a28d4062cb0170733d72f814f71c3093",
+  "status": "approved"
+ },
+ "6964b4ef67fd8b0001b7a39c": {
+  "digest": "9c946a31fa28a20fe301587522bbd10c33c98fa50136ae201086b28771e06cd8",
+  "status": "approved"
+ },
+ "66b07ad7d835de0001ad6348": {
+  "digest": "d6b3330c64b867a76afca607073e51a80497c7d10653dbd717ad2004ba5e4e96",
+  "status": "approved"
+ },
+ "64818a1ce5c9cb0001f770e0": {
+  "digest": "5b9fab484ad2cda011c00893c99d416f6e5f2b7cc34a8d76ca2ff738dc88da9c",
+  "status": "approved"
+ },
+ "6492be14d721f90001743f32": {
+  "digest": "b3eb3d1215aaa3eb598dbae39add44d880f3927e48b2834e3dffed8a46d8d8e2",
+  "status": "approved"
+ },
+ "54af5ef25c5f72d2058c5bd0": {
+  "digest": "6c3076fa3233f5913cb9cd33df76e5e82731afdf2baaa767da8c1224e4f8e976",
+  "status": "approved"
+ },
+ "595f4f20ff247f33e297eb8d": {
+  "digest": "10ad48efaa98f1b225871b24ffd703beb6f07864a3883c54d0879f292067ad81",
+  "status": "approved"
+ },
+ "564b0b02a9f7e955480feff6": {
+  "digest": "b31b0df95d4ed91a195e1b366265326c749b42c3857a32f14be11a8192834a4a",
+  "status": "approved"
+ },
+ "54af5ef25c5f72d2058c5bcd": {
+  "digest": "661c448d571100fbc130f397b20fa56674792af170a44e08a8734651ce0c1530",
+  "status": "rejected",
+  "note": "侧面视角里 Y 字和 04 I 字几乎一样，Y 的特点（双臂斜向外约 45°）看不出来。请和本 lane 的 05/07/08/09 一样改用俯视，终点双臂在头前方斜开成 Y。"
+ },
+ "595f4efcff247f33e297eb77": {
+  "digest": "fa6bc841d662ee630e651f30c10e7b9635c32420d57ebaeda08db99389dc273b",
+  "status": "approved"
+ },
+ "586cfd9c124816784056bf74": {
+  "digest": "c6d91e6af650cefa71dd83aa6648b492ddc49d8704e0d7e1a8449fffb4d4e670",
+  "status": "approved"
+ },
+ "586cfd8c124816784056bf2e": {
+  "digest": "c283cd564b8ad900b5dfb6cddb8a06d8c49a91c10c1807df20fc1f8214f2cdfb",
+  "status": "approved"
+ },
+ "54af5ef25c5f72d2058c5c0f": {
+  "digest": "a0ea8ec9a61ec10bfe8bbaa6f3c87503342061baa826c3cac08907cbae8e15ee",
+  "status": "approved"
  }
 }
