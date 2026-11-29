@@ -63,17 +63,17 @@ python3 scripts/configure_client.py           # 从 .env.local 生成 Steady/Clo
 
 ## 当前进度（2026-11-29，v0.1.0-alpha.2）
 
-**已在 main**：原生绿色 UI 与账户流程、HealthKit 读取、邮箱 OTP 登录、Supabase 同步与 8 个 Edge Functions、DeepSeek AI（日报/对话/计划草案）、教练页训练合集与器材动画、设计系统对齐；训练闭环（模板、组记录、双进阶、目录 v2、下肢课程）；1,324 条 MIT 动作文本库（阶段 1）；前/后肌肉图（阶段 2）；预估 1RM、PR、热身组、杠铃片计算（阶段 3 第 1 批）；修好的 XCUI；胸部动作库 280 个、背部动作库 184 个 SVG 动画。
+**已在 main**：原生绿色 UI 与账户流程、HealthKit 读取、邮箱 OTP 登录、Supabase 同步与 8 个 Edge Functions、DeepSeek AI（日报/对话/计划草案）、教练页训练合集与器材动画、设计系统对齐；训练闭环（模板、组记录、双进阶、目录 v2、下肢课程）；1,324 条 MIT 动作文本库（阶段 1）；前/后肌肉图（阶段 2）；预估 1RM、PR、热身组、杠铃片计算（阶段 3 第 1 批）；修好的 XCUI；胸部动作库 280 个、背部动作库 189 个 SVG 动画。
 
 **动作库 SVG（`tools/action-library`，来源是 Keep 动作库帧图）**：
 - 胸部 280/280 已上线。
-- 背部在单独仓库 `../steady-back-actions` 分 lane 制作（每个 lane 一个 Claude 会话写 JSON、开 PR，主会话在本仓库跑 `collect.py` 对照原片验收，结论写进 `tools/action-library/reviews/back.json`）。442 个中已通过 184（已进 App）、需返工 12、未开始 246。返工中：lane-13（PR #14，7 个）、lane-17/04、lane-18/05（已改，待复验）、lane-19/07 和 08、lane-24/06。lane-20 的 03、08 需要「脚挂悬挂带」器材，暂缓。lane-03、04、41 等器材（划船机、罗马椅等）还没有模型。
+- 背部在单独仓库 `../steady-back-actions` 分 lane 制作（每个 lane 一个 Claude 会话写 JSON、开 PR，主会话在本仓库跑 `collect.py` 对照原片验收，结论写进 `tools/action-library/reviews/back.json`）。442 个中已通过 189（已进 App）、需返工 7（lane-13，PR #14）、未开始 246。lane-20 的 03、08 需要「脚挂悬挂带」器材，暂缓。lane-03、04、41 等器材（划船机、罗马椅等）还没有模型。
 - 其余部位（肩、手臂、腹、腿、全身）未开始，共 4,730 个动作、去镜像后约 3,699 个。
 
 **仍未完成**：真机 HealthKit 与跨设备恢复验收；中国大陆网络验收；动作库中文名（机器翻译）人工审核；屏幕上点「加入这 3 组热身」未测；未提交 TestFlight。
 
 ## 下一步（建议顺序）
 
-1. 背部：复验返工的动作，继续开 lane（16–24 之外的无器械和器械 lane），补「脚挂悬挂带」等器材；通过后 `node tools/action-library/export.mjs --part back` 并生成图标。
+1. 背部：lane-13 返工后复验，继续开 lane（16–24 之外的无器械和器械 lane），补「脚挂悬挂带」等器材；通过后 `node tools/action-library/export.mjs --part back` 并生成图标。
 2. 阶段 3 后续：RIR/RPE、线性进阶与减载、超级组、A/B/C 轮换、入门模板（PPL/上下肢/全身/5×5）、替换动作、Strong/Hevy CSV 导入。阶段 2 剩余：趋势页按周的肌群训练量。
 3. 发布前：真机验收、中文名审核，并确认动作库所依据的第三方视频素材的使用授权。

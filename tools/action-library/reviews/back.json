@@ -610,11 +610,6 @@
   "digest": "a979b035b822180595d40bbe77eb5715b1bcae8b8c2d12ed0bd9fab32ab5e57d",
   "status": "approved"
  },
- "5dd26b62e38108679c0608d3": {
-  "digest": "2ce97f61259e07f496a282a136c509bee3d3234599abc7547c1b014f76a47a91",
-  "status": "rejected",
-  "note": "原片是坐姿俯身、胸口贴近大腿，现在背面图里躯干是直立的，看起来像坐直做弹力带开合。改成侧面视角画出俯身（躯干接近水平、胸口靠近大腿、头低于肩），手臂向外打开用侧面里的上下摆幅表现，并在 observation 里说明；或保留背面但让躯干明显前倾、头部沉到肩线以下。"
- },
  "5dd25005e38108679c04ef8e": {
   "digest": "5c6e57fda421baa6f1821d0361d804ca1cd2b5676ddda73e6bb16782f03ec127",
   "status": "approved"
@@ -654,11 +649,6 @@
  "662a12c2df32480001bf6a7e": {
   "digest": "a4b56a2979107ac73c18138f7c424d3902868adf33d40dbcfdfc0903bc13b791",
   "status": "approved"
- },
- "5d9d5ef8e7ea5d4a78340d09": {
-  "digest": "6d82a4ea46031c992369ac2d53c0483d6925cfe5d80b2746083cbe8555681efd",
-  "status": "rejected",
-  "note": "原片双手之间拉着一根弹力带，动画里没有画。弹力带两端都在手上，可以画（参考已通过的 lane-16/06 弹力带颈后伸展、lane-17/08 弹力带双臂开合的写法），请补上。"
  },
  "662a11e00cc0370001df37bb": {
   "digest": "2e0d1e8cb7afac37accf074128355ab6f0a77aae4d92a33b939e8839aa90827b",
@@ -703,16 +693,6 @@
  "595f4e1fff247f33e297eab7": {
   "digest": "61ed2dd88b89eab10e86981363d26f26ef37a7b1bea034eedac13dd95be82bc6",
   "status": "approved"
- },
- "66b08543556844000182257e": {
-  "digest": "45341eca032d357d318df7d6f7c2bd3386c7beef26c511dd986de662b22a46f9",
-  "status": "rejected",
-  "note": "原片终点是深弓步：前膝约 90°、后膝接近地面，双臂举过头顶拉住悬挂带。现在只是站着前倾、后腿伸直，看不出弓步，侧伸展也看不出来。请按原片画出深弓步；侧向伸展在侧面看不出时，改用背面视角表现躯干向一侧侧屈。"
- },
- "66b084ca5568440001821e01": {
-  "digest": "1c696833319cd83086549bf4a6a2ec179c9ca3fd1824090eee20c34120a8ac1f",
-  "status": "rejected",
-  "note": "原片终点是深弓步：前膝约 90°、后膝接近地面，躯干后仰、双臂过头拉住悬挂带。现在只是站着前倾、后腿伸直，看不出弓步，也看不出脊柱伸展。请按原片画出深弓步和躯干后仰。"
  },
  "66b08b0cf370cc0001dec608": {
   "digest": "b338e2343c8e69783b2aa1cef9105301ae921944f13b6254b5e7017ac7400374",
@@ -774,11 +754,6 @@
   "digest": "b31b0df95d4ed91a195e1b366265326c749b42c3857a32f14be11a8192834a4a",
   "status": "approved"
  },
- "54af5ef25c5f72d2058c5bcd": {
-  "digest": "661c448d571100fbc130f397b20fa56674792af170a44e08a8734651ce0c1530",
-  "status": "rejected",
-  "note": "侧面视角里 Y 字和 04 I 字几乎一样，Y 的特点（双臂斜向外约 45°）看不出来。请和本 lane 的 05/07/08/09 一样改用俯视，终点双臂在头前方斜开成 Y。"
- },
  "595f4efcff247f33e297eb77": {
   "digest": "fa6bc841d662ee630e651f30c10e7b9635c32420d57ebaeda08db99389dc273b",
   "status": "approved"
@@ -793,6 +768,26 @@
  },
  "54af5ef25c5f72d2058c5c0f": {
   "digest": "a0ea8ec9a61ec10bfe8bbaa6f3c87503342061baa826c3cac08907cbae8e15ee",
+  "status": "approved"
+ },
+ "5d9d5ef8e7ea5d4a78340d09": {
+  "digest": "00b82d53c2e2e938eaab1359c9daeae54d6e2b32a6517a88dd0715671fc17cdc",
+  "status": "approved"
+ },
+ "5dd26b62e38108679c0608d3": {
+  "digest": "dbbd9c4f6d91c54754343769b25b63a942c0fe9c19677552c8d1e5cbca5feb3e",
+  "status": "approved"
+ },
+ "66b08543556844000182257e": {
+  "digest": "c111e72e261eb7c6526a535ef906db2563453acc954891a27eacb14a8def286f",
+  "status": "approved"
+ },
+ "66b084ca5568440001821e01": {
+  "digest": "83d8ebf39533a948037552d9a172737e8436119c4157e370a352e1b902f04852",
+  "status": "approved"
+ },
+ "54af5ef25c5f72d2058c5bcd": {
+  "digest": "a7d1b9e5946b2f4446ccc9056ce2d12be4c6ca720c73587cf745bb91006e73a0",
   "status": "approved"
  }
 }
