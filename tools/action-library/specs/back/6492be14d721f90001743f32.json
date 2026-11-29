@@ -1,0 +1,154 @@
+{
+  "sourceID": "6492be14d721f90001743f32",
+  "sourceName": "90° 跪姿窄距俯卧撑",
+  "part": "back",
+  "title": "90° 跪姿窄距俯卧撑",
+  "variant": "膝在髋下的四点跪姿 · 双手略窄于肩、肘贴肋骨向后弯 · 侧面",
+  "view": "side",
+  "mirror": true,
+  "hands": {
+    "near": "open",
+    "far": "open"
+  },
+  "times": [
+    3.1,
+    3.5,
+    4.05,
+    4.35,
+    5.0,
+    5.59
+  ],
+  "levels": [
+    0,
+    0.4,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 78,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -10,
+      "head": 0,
+      "arms": {
+        "near": {
+          "f": 1
+        },
+        "far": {
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 80,
+          "knee": 100,
+          "ankle": 5
+        },
+        "far": {
+          "hip": 80,
+          "knee": 100,
+          "ankle": 5
+        }
+      }
+    },
+    "1": {
+      "pelvis": 104,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -8,
+      "head": 0,
+      "arms": {
+        "near": {
+          "f": 1
+        },
+        "far": {
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 92,
+          "knee": 100,
+          "ankle": 5
+        },
+        "far": {
+          "hip": 92,
+          "knee": 100,
+          "ankle": 5
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "knee",
+    "side": "near",
+    "at": {
+      "x": -40,
+      "y": -8
+    }
+  },
+  "contacts": {
+    "hand": {
+      "near": {
+        "from": "shoulder",
+        "atLevel": 0,
+        "dx": -2,
+        "y": -5,
+        "flat": true,
+        "bend": -1
+      },
+      "far": {
+        "from": "shoulder",
+        "atLevel": 0,
+        "dx": -2,
+        "y": -5,
+        "flat": true,
+        "bend": -1
+      }
+    }
+  },
+  "equipment": [
+    {
+      "type": "mat",
+      "x": -175,
+      "length": 330
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "triceps.long",
+      "triceps.lat",
+      "pec.lower"
+    ],
+    "secondary": [
+      "pec.upper",
+      "deltoid.ant",
+      "serratus"
+    ]
+  },
+  "primaryNames": [
+    "肱三头肌",
+    "胸大肌"
+  ],
+  "cue": "四点跪稳，两手收到比肩稍窄的位置。下放时手肘擦着身体两侧往后弯，头接近垫面再撑回，顶端手臂伸直不锁死。",
+  "mistake": {
+    "title": "手肘往两边张开",
+    "fix": "两手别放得太开，下放时让上臂贴着肋骨往脚的方向走，肘尖朝后不朝外。",
+    "basis": "通用训练常识：窄距俯卧撑肘外翻会把负荷从肱三头肌转到肩前侧。",
+    "level": 1,
+    "override": {
+      "arms": {
+        "near": {
+          "f": 0.55
+        },
+        "far": {
+          "f": 0.55
+        }
+      }
+    }
+  },
+  "observation": "0~8 秒为侧面机位，人物头朝画面左侧；8 秒后换成斜前方，用来确认两手间距比肩略窄。膝盖在髋下方、小腿贴垫、脚尖勾地。取第 2 次：3.10 秒手臂伸直的顶端，4.35 秒屈肘到头接近垫面，5.59 秒撑回。和宽距版不同，下放时肘贴着身体向后，侧面能看到上臂顺着躯干方向；宽距版肘向外展开。侧面看不出手的左右距离，靠肘的方向和斜前方机位区分。"
+}

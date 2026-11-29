@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {lesson} from './build.mjs';
+import {lesson, runtime} from './build.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
@@ -19,18 +19,21 @@ const specsDir = path.join(here, 'specs', part);
 const out = path.join(root, 'Sources/SteadyCore/Resources/TrainingCollections/ActionLibrary', part);
 const reviews = JSON.parse(fs.readFileSync(path.join(here, 'reviews', `${part}.json`), 'utf8'));
 
-const GROUPS = ['俯卧撑', '其他徒手', '哑铃与壶铃', '杠铃', '器械与绳索', '弹力带与悬挂带', '球与小器材', '拉伸放松'];
+const GROUPS = part === 'back'
+  ? ['引体与悬垂', '哑铃与壶铃', '杠铃与器械', '弹力带与悬挂带', '球与小器材', '徒手', '拉伸放松']
+  : ['俯卧撑', '其他徒手', '哑铃与壶铃', '杠铃', '器械与绳索', '弹力带与悬挂带', '球与小器材', '拉伸放松'];
 const EQUIPMENT_NAMES = {
   bench: '训练凳', dumbbell: '哑铃', library_dumbbell: '哑铃', library_goblet: '哑铃', kettlebell: '壶铃', roller: '泡沫轴',
   band: '弹力带', trx: '悬挂带', chest_wall: '墙面', wall_back: '墙面', barbell: '杠铃', smith: '史密斯机', bosu: '波速球',
   ring: '普拉提圈', pushup_bars: '俯卧撑支架', box: '垫高物', chest_parallelBars: '双杠', reference_press: '推胸器械',
-  library_chestPress: '推胸器械', lever: '推胸器械', vipr: 'VIPR 训练管', sandbag: '牛角包', massage_gun: '筋膜枪',
+  library_chestPress: '推胸器械', lever: '推胸器械', pullup_bar: '单杠', pulldown: '高位下拉机', landmine: '地雷管', vipr: 'VIPR 训练管', sandbag: '牛角包', massage_gun: '筋膜枪',
 };
 
 function equipmentName(e) {
   if (e.type === 'ball' || (e.type === 'top' && e.kind === 'ball')) return e.kind === 'medicine' ? '药球' : (e.r ?? 60) < 12 ? '筋膜球' : '健身球';
   if (e.type === 'top') return {bench: '训练凳', bosu: '波速球'}[e.kind] ?? null;
   if (e.type === 'cable') return e.style === 'band' ? '弹力绳' : '绳索';
+  if (e.type === 'box' && e.kind === 'step') return '台阶';
   return EQUIPMENT_NAMES[e.type] ?? null;
 }
 
@@ -38,6 +41,14 @@ function group(spec) {
   if (/拉伸|放松/.test(spec.title)) return '拉伸放松';
   const types = new Set((spec.equipment ?? []).map(e => e.type === 'cable' && e.style === 'band' ? 'band' : e.type));
   const has = (...t) => t.some(x => types.has(x));
+  if (part === 'back') {
+    if (has('pullup_bar', 'chest_parallelBars')) return '引体与悬垂';
+    if (has('barbell', 'smith', 'cable', 'pulldown', 'landmine', 'lever')) return '杠铃与器械';
+    if (has('dumbbell', 'kettlebell')) return '哑铃与壶铃';
+    if (has('band', 'trx')) return '弹力带与悬挂带';
+    if (has('ball', 'bosu', 'box', 'roller', 'pushup_bars', 'ring') || (spec.equipment ?? []).some(e => e.type === 'top' && e.kind === 'ball')) return '球与小器材';
+    return '徒手';
+  }
   if (has('lever', 'library_chestPress', 'reference_press', 'smith', 'chest_parallelBars', 'cable')) return '器械与绳索';
   if (has('barbell')) return '杠铃';
   if (has('dumbbell', 'kettlebell', 'library_dumbbell', 'library_goblet')) return '哑铃与壶铃';
@@ -72,7 +83,7 @@ function record(spec, id, data) {
     title, instruction, startSeconds: t[i], endSeconds: i === 4 ? duration : t[i + 1], previewTimeSeconds: t[i],
   }));
   const equipment = [...new Set((spec.equipment ?? []).map(equipmentName).filter(Boolean))];
-  const summary = spec.variant.replace(/\s*·\s*(侧面|正面|俯视)示范\s*$/, '');
+  const summary = spec.variant.replace(/\s*·\s*(侧面|正面|背面|俯视)(示范|视角)?\s*$/, '');
   return {
     id: spec.sourceID, title: spec.title, group: group(spec), equipment,
     lesson: {
@@ -95,7 +106,10 @@ const approved = Object.entries(reviews).filter(([, v]) => v.status === 'approve
 const ids = approved.filter(id => fs.existsSync(path.join(specsDir, `${id}.json`))).sort();
 fs.rmSync(out, {recursive: true, force: true});
 fs.mkdirSync(out, {recursive: true});
-fs.copyFileSync(path.join(root, 'build/action-library/video-reference-runtime.js'), path.join(out, 'video-reference-runtime.js'));
+// Built from the current engine + tools/video-svg sources, never from a stale build/ copy.
+const shippedRuntime = runtime();
+if (/原片|视频|Keep/.test(shippedRuntime)) throw new Error('video-reference-runtime.js mentions the source videos');
+fs.writeFileSync(path.join(out, 'video-reference-runtime.js'), shippedRuntime);
 const rows = [];
 for (const sid of ids) {
   const spec = JSON.parse(fs.readFileSync(path.join(specsDir, `${sid}.json`), 'utf8'));

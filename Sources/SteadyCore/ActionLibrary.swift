@@ -48,8 +48,8 @@ public struct ActionLibraryGroup: Sendable, Identifiable {
 }
 
 public enum ActionLibrary {
-    public static let parts = ["chest"]
-    public static func title(part: String) -> String { part == "chest" ? "胸部" : part }
+    public static let parts = ["chest", "back"]
+    public static func title(part: String) -> String { ["chest": "胸部", "back": "背部"][part] ?? part }
 
     private static let cache = Cache()
     private final class Cache: @unchecked Sendable {

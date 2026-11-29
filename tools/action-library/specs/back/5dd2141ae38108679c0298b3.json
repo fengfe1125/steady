@@ -1,0 +1,152 @@
+{
+  "sourceID": "5dd2141ae38108679c0298b3",
+  "sourceName": "俯身弹力带 W 伸展",
+  "part": "back",
+  "title": "俯身弹力带 W 伸展",
+  "variant": "双脚踩带俯身 · 屈肘向后上方打开成 W · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    2.9,
+    3.25,
+    3.8,
+    4.05,
+    4.6,
+    5.21
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 67,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 58,
+          "el": 10,
+          "f": 1
+        },
+        "far": {
+          "sh": 58,
+          "el": 10,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 58,
+          "knee": 22
+        },
+        "far": {
+          "hip": 58,
+          "knee": 22
+        }
+      }
+    },
+    "1": {
+      "pelvis": 67,
+      "lumbar": 0,
+      "thorax": -4,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": -40,
+          "el": 135,
+          "f": 0.65
+        },
+        "far": {
+          "sh": -40,
+          "el": 135,
+          "f": 0.65
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 58,
+          "knee": 22
+        },
+        "far": {
+          "hip": 58,
+          "knee": 22
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -20,
+      "y": -165
+    }
+  },
+  "contacts": {
+    "ankle": {
+      "near": {
+        "x": 14,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      },
+      "far": {
+        "x": 4,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      }
+    }
+  },
+  "equipment": [
+    {
+      "type": "cable",
+      "anchor": {
+        "x": 12,
+        "y": -3
+      },
+      "hands": [
+        "near",
+        "far"
+      ],
+      "style": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "trap.mid",
+      "rhomboid",
+      "deltoid.post"
+    ],
+    "secondary": [
+      "infraspinatus",
+      "trap.lower",
+      "erectors"
+    ]
+  },
+  "primaryNames": [
+    "中背部",
+    "三角肌后束"
+  ],
+  "cue": "双脚并拢压住弹力带，屈髋让上身前倾约 30 度、背部保持平直。手肘弯曲向后上方带，两臂在身体两侧形成 W，停一下挤紧肩胛再慢放。",
+  "mistake": {
+    "title": "拱背含胸",
+    "fix": "腹部收紧，胸口微微打开，从头顶到尾骨保持一条直线，拉不动就换轻一点的带子。",
+    "basis": "资料常见错误：弯腰弓背。",
+    "level": 0.6,
+    "override": {
+      "lumbar": 14,
+      "thorax": 12,
+      "neck": 6,
+      "head": 6
+    }
+  },
+  "observation": "原片前 8 秒为侧面、人物朝右，8 秒后切到正面。选侧面段第 2 次：2.90 秒手臂垂在小腿前，4.05 秒手肘收到身体后方、手在胸侧，5.21 秒回到下垂。双脚并拢踩带、屈膝屈髋，上身约比水平高 30 度，头是最高点。正面段能看到两肘外开、前臂向上，形成 W；侧面看不出外开，用上臂透视缩短 f 0.65 表示。弹力带用 cable 的 band 样式，固定点放在脚下。角度为人工拟合。"
+}

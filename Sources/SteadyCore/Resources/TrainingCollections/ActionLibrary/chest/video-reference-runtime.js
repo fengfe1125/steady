@@ -3316,6 +3316,54 @@ T.massage_gun={
   line(g,tail,tip,15,'var(--frame-dark)');C(g,tip.x+u.x*6,tip.y+u.y*6,8,'metal-mid');},
  bounds(){return [];}
 };
+// ---- Back library additions.
+// Pull-up bar / rack. top = bar height (default -390). Side view: the bar is seen end-on at x (default 0) in front of
+// the gripping hand, with one upright behind the body. Front/back view: a bar between two uprights at ±half (default 130),
+// drawn behind the hands (seen from behind, the bar is further from the camera than the body).
+T.pullup_bar={
+ build(l,c,it){const g=el('g',{class:'eq pullup-bar'},l.back),top=it.top??-390;
+  if(c.view==='side'){const x=it.x??0,post=el('g',{opacity:.45},g);rect(post,x-6,top,12,-top,'var(--frame-dark)');line(post,V(x-55,0),V(x+55,0),9,'var(--frame)');
+   const b=el('g',{},l.front);C(b,x,top,7,'metal-mid');C(b,x,top,3,'metal-face');return;}
+  const w=it.half??130;for(const s of [-1,1]){rect(g,s*w-6,top-14,12,14-top,'var(--frame-dark)');line(g,V(s*w-32,0),V(s*w+32,0),9,'var(--frame)');}
+  line(g,V(-w-6,top),V(w+6,top),7,'var(--metal-mid)');},
+ update(){},
+ bounds(c,it){const top=it.top??-390;if(c.view==='side'){const x=it.x??0;return [V(x-55,top-8),V(x+55,0)];}const w=(it.half??130)+32;return [V(-w,top-16),V(w,0)];}
+};
+// Lat pulldown machine. The person sits facing the machine; a cable runs from the top pulley to the grip in the hands.
+// Side view (face +x): column at x (default 120, in front of the knees), pulley {x, y} on a boom above the hands
+// (default {x: 20, y: -425}), seat {x, w, top} (default {x: -45, w: 80, top: -95}), thigh pad {x, y} on top of the
+// thighs (default: 20 past the seat front edge, seat.top - 30; pad: false hides it).
+// Front/back view: frame with uprights at ±half (default 120), pulley at (0, top + 18), seat centred under the hips
+// (seat.top default -86), thigh pads beyond the knees at seat.top - 30 (behind the body: seen from behind they are on the far side).
+// grip: 'bar' (default, wide straight bar; ext = how far it passes the hands, default 38), 'v' (close neutral handle),
+// 'rope', 'single' (one handle; set hands to the pulling hand, e.g. ["r"] or ["near"]).
+T.pulldown={
+ build(l,c,it){const g=el('g',{class:'eq pulldown'},l.back),top=it.top??-440;it.front=el('g',{class:'eq pulldown-pad'},l.front);
+  if(c.view==='side'){const X=it.x??120,P=it.pulley??{x:20,y:top+15},S={x:-45,w:80,top:-95,...it.seat};it.P=P;
+   rect(g,X-7,top,14,-top,'var(--frame-dark)');line(g,V(X-45,0),V(X+70,0),9,'var(--frame)');
+   for(let i=0;i<8;i++)rect(g,X+14,-150+i*12,40,10,'var(--metal-mid)');line(g,V(X+34,top+10),V(X+34,-150),2,'var(--cable)');
+   line(g,V(X,top+8),V(P.x,P.y-10),9,'var(--frame)');C(g,P.x,P.y,9,'metal');C(g,P.x,P.y,4,'metal-face');
+   rect(g,S.x,S.top,S.w,12,'var(--pad)');line(g,V(S.x+S.w/2,S.top+12),V(S.x+S.w/2,0),8,'var(--frame-dark)');line(g,V(S.x,0),V(S.x+S.w,0),8,'var(--frame)');
+   if(it.pad!==false){const D={x:S.x+S.w+20,y:S.top-30,...it.pad};line(g,V(X,D.y+6),V(D.x,D.y+6),6,'var(--frame-dark)');C(it.front,D.x,D.y,11,'pad');}}
+  else{const w=it.half??120,P=V(0,top+18),S={w:96,top:-86,...it.seat};it.P=P;
+   for(const s of [-1,1]){rect(g,s*w-6,top,12,-top,'var(--frame-dark)');line(g,V(s*w-30,0),V(s*w+30,0),9,'var(--frame)');}
+   line(g,V(-w,top+4),V(w,top+4),9,'var(--frame)');C(g,P.x,P.y,9,'metal');C(g,P.x,P.y,4,'metal-face');
+   rect(g,-S.w/2,S.top,S.w,12,'var(--pad)');line(g,V(0,S.top+12),V(0,0),8,'var(--frame-dark)');line(g,V(-45,0),V(45,0),8,'var(--frame)');
+   if(it.pad!==false)for(const s of [-1,1]){line(g,V(s*w,S.top-30),V(s*30,S.top-30),5,'var(--frame-dark)');line(g,V(s*70,S.top-30),V(s*34,S.top-30),12,'var(--pad)');}}
+  it.cable=el('path',{class:'cable'},l.back);it.gripG=el('g',{},l.back);this.update(c,it);},
+ update(c,it){const hs=(it.hands??sides(c)).map(s=>HW(c,s)).filter(Boolean);if(!hs.length)return;const g=it.gripG;g.replaceChildren();
+  const m=V(hs.reduce((a,h)=>a+h.x,0)/hs.length,Math.min(...hs.map(h=>h.y)));const grip=it.grip??'bar';let A=m;
+  if(c.view==='side'){
+   if(grip==='rope'){A=V(m.x,m.y-22);line(g,A,V(m.x-3,m.y+4),4,'var(--strap)');}
+   else if(grip==='v'){A=V(m.x,m.y-20);line(g,A,V(m.x,m.y),4,'var(--metal-mid)');C(g,m.x,m.y,5,'metal-mid');}
+   else{A=V(m.x,m.y-4);C(g,m.x,m.y,6,'metal-mid');}}
+  else if(grip==='bar'&&hs.length>1){const a=hs.reduce((p,h)=>h.x<p.x?h:p),b=hs.reduce((p,h)=>h.x>p.x?h:p),e=it.ext??38,y=(a.y+b.y)/2;
+   el('path',{d:`M${a.x-e},${y+10}Q${a.x-e*0.4},${y} ${a.x},${y}L${b.x},${y}Q${b.x+e*0.4},${y} ${b.x+e},${y+10}`,fill:'none',stroke:'var(--metal-mid)','stroke-width':6,'stroke-linecap':'round'},g);A=V((a.x+b.x)/2,y);}
+  else if(grip==='rope'||grip==='v'){A=V(m.x,m.y-26);for(const h of hs)line(g,A,h,grip==='rope'?5:4,grip==='rope'?'var(--strap)':'var(--metal-mid)');}
+  else{A=V(m.x,m.y-14);line(g,A,m,4,'var(--metal-mid)');line(g,V(m.x-9,m.y),V(m.x+9,m.y),6,'var(--metal-mid)');}
+  it.cable.setAttribute('d',`M${it.P.x},${it.P.y}L${A.x},${A.y}`);},
+ bounds(c,it){const top=it.top??-440;if(c.view==='side'){const X=it.x??120,S={x:-45,...it.seat};return [V(Math.min(S.x,X-45),top),V(X+70,0)];}const w=(it.half??120)+30;return [V(-w,top),V(w,0)];}
+};
 })();
 
 /* Offline video-derived lesson; same native millisecond bridge as existing artwork. */

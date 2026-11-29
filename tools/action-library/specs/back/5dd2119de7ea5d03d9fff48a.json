@@ -1,0 +1,151 @@
+{
+  "sourceID": "5dd2119de7ea5d03d9fff48a",
+  "sourceName": "俯身弹力带 Y 字伸展",
+  "part": "back",
+  "title": "俯身弹力带 Y 字伸展",
+  "variant": "双脚踩带俯身 · 直臂向前上方举成 Y · 侧面示范",
+  "view": "side",
+  "mirror": false,
+  "times": [
+    1.6,
+    1.9,
+    2.45,
+    2.67,
+    3.2,
+    3.74
+  ],
+  "levels": [
+    0,
+    0.3,
+    0.85,
+    1,
+    0.5,
+    0
+  ],
+  "poses": {
+    "0": {
+      "pelvis": 64,
+      "lumbar": 0,
+      "thorax": 0,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 100,
+          "el": 6,
+          "f": 1
+        },
+        "far": {
+          "sh": 100,
+          "el": 6,
+          "f": 1
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 52,
+          "knee": 18
+        },
+        "far": {
+          "hip": 52,
+          "knee": 18
+        }
+      }
+    },
+    "1": {
+      "pelvis": 64,
+      "lumbar": 0,
+      "thorax": -4,
+      "neck": -14,
+      "head": 0,
+      "arms": {
+        "near": {
+          "sh": 165,
+          "el": 4,
+          "f": 0.88
+        },
+        "far": {
+          "sh": 165,
+          "el": 4,
+          "f": 0.88
+        }
+      },
+      "legs": {
+        "near": {
+          "hip": 52,
+          "knee": 18
+        },
+        "far": {
+          "hip": 52,
+          "knee": 18
+        }
+      }
+    }
+  },
+  "anchor": {
+    "point": "hip",
+    "at": {
+      "x": -35,
+      "y": -166
+    }
+  },
+  "contacts": {
+    "ankle": {
+      "near": {
+        "x": 10,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      },
+      "far": {
+        "x": 0,
+        "y": -19,
+        "foot": 0,
+        "bend": -1
+      }
+    }
+  },
+  "equipment": [
+    {
+      "type": "cable",
+      "anchor": {
+        "x": 8,
+        "y": -3
+      },
+      "hands": [
+        "near",
+        "far"
+      ],
+      "style": "band"
+    }
+  ],
+  "muscles": {
+    "primary": [
+      "trap.lower",
+      "trap.mid",
+      "deltoid.post"
+    ],
+    "secondary": [
+      "rhomboid",
+      "infraspinatus",
+      "erectors"
+    ]
+  },
+  "primaryNames": [
+    "中下斜方肌",
+    "三角肌后束"
+  ],
+  "cue": "脚掌并拢压住带子，屈膝屈髋前倾，背部平直。两臂保持伸直，从身前斜下方向前上方抬到和躯干成一线，两手分开呈 Y，再慢慢放回。",
+  "mistake": {
+    "title": "耸起肩膀把手甩上去",
+    "fix": "抬臂前先把肩胛往下沉，手只举到与躯干平齐，靠背部而不是肩膀上提发力。",
+    "basis": "资料常见错误：手臂用力伸直导致肩部发力。",
+    "level": 1,
+    "override": {
+      "neck": 8,
+      "head": 14,
+      "thorax": 8
+    }
+  },
+  "observation": "原片前约 7.5 秒为侧面、人物朝右，之后切到正面。选侧面段第 2 次：1.60 秒手臂伸直斜向前下方（带子已有张力），2.67 秒手臂抬到略高于水平、与躯干成一线，3.74 秒回到斜下方。双脚并拢踩带、屈膝，臀部在脚跟后方，上身约比水平高 35 度。正面段看得到两臂向斜上方分开成 Y，侧面看不出分开，用上臂透视缩短 f 0.88 示意。弹力带用 cable 的 band 样式，固定点在脚下。角度为人工拟合。"
+}
